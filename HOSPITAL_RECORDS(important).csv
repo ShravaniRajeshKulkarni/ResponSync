@@ -1,0 +1,601 @@
+hospital_id,hospital_name,Area,hospital_type,latitude,longitude,emergency_available,total_beds,icu_beds,emergency_beds,last_verified_date,resource_id,hospital_id,resource_type,total_count,available_count,last_updated
+1,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.9314,77.6227,Yes,134,6,3,12/29/2025,1,1,Ventilator,67,58,9/6/2026
+2,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.979124,77.637054,Yes,67,8,7,1/19/2026,2,2,Operation Theatre,36,25,9/10/2026
+3,ESI Hospital,Rajajinagar,Government,12.97029,77.751628,Yes,379,19,13,6/14/2026,3,3,Blood Unit,10,6,9/11/2026
+4,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.912314,77.641375,Yes,23,26,5,3/2/2026,4,4,Operation Theatre,45,39,9/4/2026
+5,K.C. General Hospital,Malleshwaram,Government,12.989223,77.550723,Yes,410,12,3,8/18/2026,5,5,Blood Unit,78,68,9/18/2026
+6,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.003774,77.69778,Yes,329,10,1,2/11/2026,6,6,Blood Unit,9,1,9/20/2026
+7,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.016599,77.600178,Yes,60,19,9,11/17/2025,7,7,Emergency Bed,63,31,9/18/2026
+8,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.926119,77.548437,Yes,43,23,7,5/9/2026,8,8,Operation Theatre,73,5,9/17/2026
+9,Manipal Hospital,Old Airport Road,Multi-Specialty,12.981243,77.643732,Yes,214,10,14,11/13/2025,9,9,Blood Unit,54,48,9/14/2026
+10,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.922801,77.545642,Yes,363,10,2,11/27/2025,10,10,ICU,11,4,9/20/2026
+11,NIMHANS,Hosur Road,Specialty,13.003773,77.568858,Yes,256,14,8,11/11/2025,11,11,Ventilator,55,49,9/8/2026
+12,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.017357,77.595394,Yes,413,26,1,6/9/2026,12,12,Operation Theatre,41,10,9/21/2026
+13,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.84764,77.659409,Yes,53,8,10,6/18/2026,13,13,Blood Unit,42,3,9/12/2026
+14,Sagar Hospitals,Jayanagar,Multi-Specialty,12.940765,77.578316,Yes,254,6,8,7/25/2026,14,14,ICU,71,59,9/8/2026
+15,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.03776,77.597312,Yes,402,20,13,12/10/2025,15,15,Emergency Bed,62,46,9/18/2026
+16,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.005896,77.698979,Yes,90,18,15,8/19/2026,16,16,ICU,19,18,9/4/2026
+17,Vanivilas Hospital,Kalaseepalyam,Government,12.848089,77.657423,Yes,101,27,13,12/3/2025,17,17,ICU,74,50,9/21/2026
+18,Victoria Hospital,K.R. Market,Government,12.977478,77.641567,Yes,259,18,8,12/25/2025,18,18,Operation Theatre,46,1,9/29/2026
+19,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.971242,77.746816,Yes,473,19,8,11/10/2025,19,19,Blood Unit,63,25,9/6/2026
+20,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.987892,77.552478,Yes,252,2,8,1/21/2026,20,20,Emergency Bed,63,32,9/24/2026
+21,ESI Hospital,Rajajinagar,Government,13.003561,77.567751,Yes,340,11,6,7/18/2026,21,21,Emergency Bed,25,2,10/1/2026
+22,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.9276,77.547115,Yes,418,18,0,12/2/2025,22,22,Ventilator,62,5,9/18/2026
+23,K.C. General Hospital,Malleshwaram,Government,12.990909,77.549895,Yes,205,30,9,6/4/2026,23,23,Blood Unit,54,39,9/4/2026
+24,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.843127,77.660739,Yes,60,4,15,8/30/2026,24,24,Operation Theatre,25,17,9/22/2026
+25,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.021727,77.593827,Yes,263,19,5,5/22/2026,25,25,ICU,10,5,9/16/2026
+26,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.000979,77.619385,Yes,128,19,6,4/28/2026,26,26,ICU,24,4,9/29/2026
+27,Manipal Hospital,Old Airport Road,Multi-Specialty,13.010961,77.696199,Yes,244,30,14,8/4/2026,27,27,Operation Theatre,11,4,9/25/2026
+28,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.033598,77.595705,Yes,321,19,7,12/7/2025,28,28,Ventilator,62,40,9/29/2026
+29,NIMHANS,Hosur Road,Specialty,13.031858,77.598663,Yes,50,9,2,9/18/2026,29,29,ICU,20,6,10/4/2026
+30,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.987567,77.550904,Yes,362,17,6,1/1/2026,30,30,Emergency Bed,37,29,9/19/2026
+31,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.926787,77.596859,Yes,315,17,7,2/4/2026,31,31,Blood Unit,68,0,9/15/2026
+32,Sagar Hospitals,Jayanagar,Multi-Specialty,12.927923,77.675175,Yes,240,13,13,3/8/2026,32,32,ICU,68,27,9/16/2026
+33,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.914511,77.635333,Yes,354,22,3,9/3/2026,33,33,Operation Theatre,65,52,9/20/2026
+34,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.008826,77.697405,Yes,75,9,6,6/29/2026,34,34,Blood Unit,15,0,9/27/2026
+35,Vanivilas Hospital,Kalaseepalyam,Government,13.019189,77.596175,Yes,162,16,7,8/27/2026,35,35,Ventilator,75,71,9/8/2026
+36,Victoria Hospital,K.R. Market,Government,12.914064,77.641748,Yes,70,3,0,8/18/2026,36,36,Emergency Bed,31,11,9/30/2026
+37,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.03313,77.596885,Yes,129,29,12,9/4/2026,37,37,Ventilator,12,0,9/30/2026
+38,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.002532,77.574782,Yes,155,27,14,5/11/2026,38,38,Blood Unit,9,9,9/25/2026
+39,ESI Hospital,Rajajinagar,Government,12.931973,77.680244,Yes,421,19,15,7/17/2026,39,39,Emergency Bed,47,3,10/1/2026
+40,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.026374,77.54375,Yes,316,25,1,4/27/2026,40,40,ICU,58,10,9/13/2026
+41,K.C. General Hospital,Malleshwaram,Government,12.841601,77.660014,Yes,490,29,5,9/5/2026,41,41,Blood Unit,41,38,9/16/2026
+42,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.994641,77.617487,Yes,324,4,7,3/12/2026,42,42,ICU,76,58,9/11/2026
+43,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.938733,77.625057,Yes,316,21,1,11/21/2025,43,43,Ventilator,79,4,10/2/2026
+44,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.977754,77.641469,Yes,287,12,8,6/22/2026,44,44,Ventilator,43,23,9/6/2026
+45,Manipal Hospital,Old Airport Road,Multi-Specialty,12.988909,77.552166,Yes,363,22,9,2/12/2026,45,45,Emergency Bed,53,48,9/21/2026
+46,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.994432,77.556486,Yes,24,16,3,8/28/2026,46,46,Emergency Bed,75,37,9/19/2026
+47,NIMHANS,Hosur Road,Specialty,13.017305,77.594922,Yes,497,13,2,6/1/2026,47,47,Emergency Bed,22,22,9/7/2026
+48,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.92378,77.546305,Yes,298,24,9,11/25/2025,48,48,Ventilator,40,33,9/21/2026
+49,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.994063,77.622537,Yes,173,23,3,7/28/2026,49,49,ICU,72,26,9/15/2026
+50,Sagar Hospitals,Jayanagar,Multi-Specialty,12.956023,77.694256,Yes,303,6,8,5/13/2026,50,50,Emergency Bed,12,9,9/11/2026
+51,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.029741,77.537629,Yes,344,29,8,1/19/2026,51,51,Emergency Bed,72,61,9/11/2026
+52,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.939609,77.578265,Yes,46,4,13,5/16/2026,52,52,Operation Theatre,41,38,9/7/2026
+53,Vanivilas Hospital,Kalaseepalyam,Government,12.841228,77.662369,Yes,346,10,5,2/20/2026,53,53,Ventilator,45,33,9/16/2026
+54,Victoria Hospital,K.R. Market,Government,13.021245,77.597287,Yes,77,4,4,12/29/2025,54,54,ICU,50,39,9/16/2026
+55,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.847877,77.66086,Yes,95,15,4,9/13/2026,55,55,Blood Unit,68,63,9/19/2026
+56,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.915517,77.613565,Yes,460,3,11,6/19/2026,56,56,Blood Unit,28,7,9/12/2026
+57,ESI Hospital,Rajajinagar,Government,13.037135,77.595829,Yes,306,30,13,11/21/2025,57,57,ICU,42,0,10/1/2026
+58,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.928406,77.591694,Yes,103,27,5,3/7/2026,58,58,Operation Theatre,8,1,9/11/2026
+59,K.C. General Hospital,Malleshwaram,Government,12.967235,77.753296,Yes,420,15,7,5/21/2026,59,59,Blood Unit,31,26,9/21/2026
+60,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.005799,77.567765,Yes,466,3,15,6/13/2026,60,60,Ventilator,10,5,9/17/2026
+61,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.030533,77.539682,Yes,176,28,7,6/12/2026,61,61,Emergency Bed,32,12,9/12/2026
+62,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.97108,77.749088,Yes,162,29,2,5/15/2026,62,62,Ventilator,41,4,9/25/2026
+63,Manipal Hospital,Old Airport Road,Multi-Specialty,12.926632,77.545997,Yes,451,19,10,9/20/2026,63,63,Blood Unit,43,35,9/24/2026
+64,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.938216,77.62259,Yes,317,10,1,8/10/2026,64,64,Emergency Bed,5,5,9/24/2026
+65,NIMHANS,Hosur Road,Specialty,12.929165,77.680691,Yes,243,21,3,3/21/2026,65,65,Operation Theatre,48,46,9/16/2026
+66,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.911621,77.479355,Yes,243,2,6,4/1/2026,66,66,ICU,8,3,9/24/2026
+67,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.92696,77.679714,Yes,189,21,10,8/2/2026,67,67,Operation Theatre,48,30,9/9/2026
+68,Sagar Hospitals,Jayanagar,Multi-Specialty,12.916657,77.611435,Yes,187,14,9,12/25/2025,68,68,ICU,9,7,9/30/2026
+69,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.922535,77.595119,Yes,214,23,5,11/23/2025,69,69,Blood Unit,63,42,9/20/2026
+70,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.912508,77.483383,Yes,20,11,9,6/19/2026,70,70,Emergency Bed,57,53,9/18/2026
+71,Vanivilas Hospital,Kalaseepalyam,Government,12.932686,77.679253,Yes,184,16,14,2/20/2026,71,71,Blood Unit,43,43,9/24/2026
+72,Victoria Hospital,K.R. Market,Government,13.028089,77.54235,Yes,427,25,5,8/22/2026,72,72,Blood Unit,76,2,9/28/2026
+73,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.916724,77.611164,Yes,191,4,7,4/29/2026,73,73,Ventilator,78,45,10/2/2026
+74,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.038253,77.594179,Yes,43,9,15,11/26/2025,74,74,Ventilator,24,0,9/24/2026
+75,ESI Hospital,Rajajinagar,Government,12.978043,77.643889,Yes,314,8,12,1/24/2026,75,75,Blood Unit,53,53,9/29/2026
+76,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.004952,77.696248,Yes,22,30,3,3/1/2026,76,76,Blood Unit,78,49,9/29/2026
+77,K.C. General Hospital,Malleshwaram,Government,13.033207,77.600664,Yes,285,16,1,12/23/2025,77,77,Ventilator,19,10,9/12/2026
+78,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.03914,77.593971,Yes,88,27,14,1/6/2026,78,78,Ventilator,9,6,10/2/2026
+79,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.020364,77.6004,Yes,476,16,13,12/28/2025,79,79,ICU,68,47,9/20/2026
+80,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.914778,77.640849,Yes,263,16,8,5/31/2026,80,80,ICU,43,33,9/25/2026
+81,Manipal Hospital,Old Airport Road,Multi-Specialty,12.961227,77.69757,Yes,340,9,8,2/21/2026,81,81,Emergency Bed,27,11,9/9/2026
+82,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.980108,77.638676,Yes,191,12,2,7/26/2026,82,82,ICU,9,1,9/20/2026
+83,NIMHANS,Hosur Road,Specialty,12.92285,77.595352,Yes,381,8,2,3/6/2026,83,83,Emergency Bed,69,61,9/6/2026
+84,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.929047,77.678127,Yes,51,8,13,3/19/2026,84,84,ICU,69,24,9/24/2026
+85,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.917668,77.479156,Yes,470,26,12,2/2/2026,85,85,Blood Unit,66,39,9/10/2026
+86,Sagar Hospitals,Jayanagar,Multi-Specialty,12.973342,77.748289,Yes,219,29,13,1/2/2026,86,86,ICU,46,6,9/8/2026
+87,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.021999,77.599982,Yes,269,9,8,2/23/2026,87,87,ICU,71,26,9/11/2026
+88,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.937832,77.573689,Yes,367,27,12,7/12/2026,88,88,Operation Theatre,9,6,9/12/2026
+89,Vanivilas Hospital,Kalaseepalyam,Government,12.914956,77.642746,Yes,293,2,12,12/5/2025,89,89,Emergency Bed,71,0,9/25/2026
+90,Victoria Hospital,K.R. Market,Government,12.915404,77.479672,Yes,239,6,14,7/3/2026,90,90,Blood Unit,10,1,9/24/2026
+91,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.843281,77.658819,Yes,252,12,10,3/24/2026,91,91,Emergency Bed,64,13,9/18/2026
+92,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.961116,77.700055,Yes,149,28,2,2/6/2026,92,92,Emergency Bed,44,36,9/10/2026
+93,ESI Hospital,Rajajinagar,Government,12.971792,77.746317,Yes,199,9,2,9/14/2026,93,93,ICU,44,20,9/28/2026
+94,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.973397,77.747495,Yes,30,21,4,6/4/2026,94,94,Ventilator,29,8,9/17/2026
+95,K.C. General Hospital,Malleshwaram,Government,12.924788,77.590715,Yes,131,16,8,3/30/2026,95,95,Operation Theatre,45,42,10/1/2026
+96,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.004347,77.57461,Yes,387,5,5,4/28/2026,96,96,ICU,39,10,9/26/2026
+97,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.935829,77.627931,Yes,314,23,12,3/15/2026,97,97,Emergency Bed,19,19,9/17/2026
+98,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.024608,77.541525,Yes,341,9,3,5/3/2026,98,98,Emergency Bed,70,26,9/17/2026
+99,Manipal Hospital,Old Airport Road,Multi-Specialty,12.93757,77.625027,Yes,41,13,13,3/29/2026,99,99,Blood Unit,49,20,9/26/2026
+100,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.978448,77.63953,Yes,454,15,15,8/11/2026,100,100,Ventilator,23,18,9/27/2026
+101,NIMHANS,Hosur Road,Specialty,12.934086,77.679485,Yes,444,16,4,2/24/2026,101,101,Emergency Bed,26,9,9/15/2026
+102,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.00537,77.574624,Yes,158,21,15,2/8/2026,102,102,Blood Unit,48,28,10/3/2026
+103,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.933006,77.67914,Yes,185,29,7,8/21/2026,103,103,Emergency Bed,21,15,9/6/2026
+104,Sagar Hospitals,Jayanagar,Multi-Specialty,12.962153,77.695351,Yes,257,20,12,4/15/2026,104,104,Emergency Bed,11,6,10/3/2026
+105,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.969754,77.7485,Yes,269,8,11,5/25/2026,105,105,Operation Theatre,16,12,9/29/2026
+106,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.989237,77.553769,Yes,470,10,0,1/13/2026,106,106,Operation Theatre,80,78,9/23/2026
+107,Vanivilas Hospital,Kalaseepalyam,Government,13.024685,77.541761,Yes,270,19,7,2/3/2026,107,107,Ventilator,44,12,9/12/2026
+108,Victoria Hospital,K.R. Market,Government,12.941185,77.571138,Yes,170,9,12,6/2/2026,108,108,Emergency Bed,73,59,9/16/2026
+109,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.917912,77.609052,Yes,303,18,11,3/1/2026,109,109,Emergency Bed,21,14,10/1/2026
+110,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.018246,77.598423,Yes,158,11,8,6/8/2026,110,110,Ventilator,63,59,9/19/2026
+111,ESI Hospital,Rajajinagar,Government,12.93697,77.623024,Yes,400,19,5,6/28/2026,111,111,ICU,34,9,9/7/2026
+112,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.029909,77.538212,Yes,321,26,9,8/14/2026,112,112,Ventilator,38,25,9/29/2026
+113,K.C. General Hospital,Malleshwaram,Government,13.02637,77.538887,Yes,174,2,4,5/17/2026,113,113,Ventilator,47,29,9/19/2026
+114,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.848994,77.660627,Yes,377,6,15,8/13/2026,114,114,Emergency Bed,8,7,10/1/2026
+115,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.970393,77.749655,Yes,245,12,5,9/8/2026,115,115,Operation Theatre,49,29,9/7/2026
+116,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.962629,77.697222,Yes,440,4,12,1/26/2026,116,116,Ventilator,26,24,9/23/2026
+117,Manipal Hospital,Old Airport Road,Multi-Specialty,12.979016,77.642292,Yes,97,6,9,8/22/2026,117,117,ICU,78,65,10/1/2026
+118,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.032748,77.599116,Yes,330,21,7,1/10/2026,118,118,Emergency Bed,56,20,9/17/2026
+119,NIMHANS,Hosur Road,Specialty,13.006604,77.694542,Yes,460,20,13,5/1/2026,119,119,Ventilator,14,8,9/20/2026
+120,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.915068,77.483877,Yes,398,5,6,11/18/2025,120,120,Blood Unit,56,26,9/27/2026
+121,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,13.026117,77.536649,Yes,142,7,2,7/16/2026,121,121,Blood Unit,36,10,9/19/2026
+122,Sagar Hospitals,Jayanagar,Multi-Specialty,12.969068,77.751415,Yes,260,11,1,6/8/2026,122,122,Emergency Bed,54,21,9/28/2026
+123,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.918256,77.611724,Yes,252,4,7,5/22/2026,123,123,Operation Theatre,80,55,9/16/2026
+124,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.915389,77.486469,Yes,237,5,7,7/20/2026,124,124,Blood Unit,48,44,9/27/2026
+125,Vanivilas Hospital,Kalaseepalyam,Government,12.961713,77.693971,Yes,104,27,9,12/4/2025,125,125,Emergency Bed,27,23,9/5/2026
+126,Victoria Hospital,K.R. Market,Government,12.91747,77.482513,Yes,259,24,9,3/12/2026,126,126,Operation Theatre,78,14,9/16/2026
+127,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.959104,77.69735,Yes,61,21,1,2/25/2026,127,127,Ventilator,64,12,9/8/2026
+128,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.99183,77.549207,Yes,137,23,0,5/20/2026,128,128,ICU,61,19,9/4/2026
+129,ESI Hospital,Rajajinagar,Government,12.910422,77.48505,Yes,260,18,14,5/15/2026,129,129,Emergency Bed,56,38,10/1/2026
+130,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.007476,77.570387,Yes,436,17,2,2/6/2026,130,130,Ventilator,53,31,9/14/2026
+131,K.C. General Hospital,Malleshwaram,Government,12.924767,77.545368,Yes,73,29,5,4/19/2026,131,131,Emergency Bed,12,3,9/8/2026
+132,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.931949,77.676706,Yes,225,28,1,2/14/2026,132,132,Blood Unit,22,20,9/9/2026
+133,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.976916,77.639386,Yes,415,14,0,12/31/2025,133,133,ICU,5,5,9/30/2026
+134,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.910906,77.636401,Yes,205,21,15,11/18/2025,134,134,Blood Unit,62,18,9/22/2026
+135,Manipal Hospital,Old Airport Road,Multi-Specialty,12.91368,77.636528,Yes,301,6,9,2/22/2026,135,135,Operation Theatre,78,25,9/28/2026
+136,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.938571,77.578785,Yes,331,27,7,7/15/2026,136,136,Ventilator,45,36,9/9/2026
+137,NIMHANS,Hosur Road,Specialty,12.917007,77.610518,Yes,67,9,3,2/10/2026,137,137,Operation Theatre,43,22,10/2/2026
+138,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.936382,77.621732,Yes,497,24,9,1/17/2026,138,138,Emergency Bed,79,78,9/18/2026
+139,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.958424,77.69726,Yes,261,9,14,12/26/2025,139,139,ICU,56,54,9/25/2026
+140,Sagar Hospitals,Jayanagar,Multi-Specialty,12.924069,77.597175,Yes,280,25,4,8/30/2026,140,140,Ventilator,12,8,9/4/2026
+141,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.961281,77.700235,Yes,194,27,8,10/3/2026,141,141,Emergency Bed,11,11,9/17/2026
+142,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.918408,77.6128,Yes,316,23,15,7/20/2026,142,142,Emergency Bed,50,18,9/7/2026
+143,Vanivilas Hospital,Kalaseepalyam,Government,12.911909,77.637661,Yes,302,26,12,2/13/2026,143,143,ICU,8,6,9/12/2026
+144,Victoria Hospital,K.R. Market,Government,12.993957,77.556846,Yes,142,20,12,6/7/2026,144,144,Operation Theatre,80,80,9/24/2026
+145,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.926749,77.680358,Yes,381,27,12,3/21/2026,145,145,Operation Theatre,53,24,9/21/2026
+146,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.924963,77.590096,Yes,277,20,10,8/14/2026,146,146,ICU,74,22,9/19/2026
+147,ESI Hospital,Rajajinagar,Government,12.908398,77.642184,Yes,27,25,4,3/9/2026,147,147,ICU,22,17,9/22/2026
+148,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.921599,77.596052,Yes,155,12,12,8/24/2026,148,148,Operation Theatre,51,9,9/25/2026
+149,K.C. General Hospital,Malleshwaram,Government,12.993819,77.555875,Yes,214,12,15,12/31/2025,149,149,ICU,21,0,10/2/2026
+150,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.84614,77.658078,Yes,370,11,7,8/19/2026,150,150,ICU,7,7,9/13/2026
+151,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.934227,77.680483,Yes,380,29,3,2/19/2026,151,151,ICU,60,5,9/30/2026
+152,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.005052,77.574127,Yes,43,12,1,5/7/2026,152,152,Operation Theatre,58,57,9/9/2026
+153,Manipal Hospital,Old Airport Road,Multi-Specialty,12.924499,77.543965,Yes,291,15,5,7/9/2026,153,153,Blood Unit,59,11,9/20/2026
+154,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.000132,77.573867,Yes,337,23,7,1/23/2026,154,154,Operation Theatre,70,70,9/8/2026
+155,NIMHANS,Hosur Road,Specialty,12.911245,77.482689,Yes,150,16,8,9/30/2026,155,155,Operation Theatre,62,22,9/27/2026
+156,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.91481,77.640321,Yes,100,4,14,4/11/2026,156,156,Operation Theatre,28,19,10/4/2026
+157,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.912493,77.486696,Yes,373,10,14,5/3/2026,157,157,Operation Theatre,78,30,9/12/2026
+158,Sagar Hospitals,Jayanagar,Multi-Specialty,13.031995,77.542827,Yes,74,9,12,12/16/2025,158,158,Ventilator,69,52,9/5/2026
+159,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.926098,77.550742,Yes,171,2,12,5/17/2026,159,159,Blood Unit,74,46,10/3/2026
+160,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.970327,77.751386,Yes,401,3,15,5/11/2026,160,160,Blood Unit,9,7,9/12/2026
+161,Vanivilas Hospital,Kalaseepalyam,Government,13.036657,77.595819,Yes,345,8,8,7/26/2026,161,161,Emergency Bed,52,37,9/19/2026
+162,Victoria Hospital,K.R. Market,Government,12.938427,77.625671,Yes,178,27,14,9/17/2026,162,162,ICU,15,8,9/20/2026
+163,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.913019,77.480051,Yes,485,11,10,3/6/2026,163,163,Emergency Bed,71,66,9/6/2026
+164,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.001106,77.573192,Yes,468,13,8,7/12/2026,164,164,ICU,16,15,9/14/2026
+165,ESI Hospital,Rajajinagar,Government,12.962412,77.700954,Yes,432,11,10,8/7/2026,165,165,Blood Unit,14,12,9/16/2026
+166,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.915303,77.636026,Yes,135,29,12,12/23/2025,166,166,Blood Unit,44,3,9/6/2026
+167,K.C. General Hospital,Malleshwaram,Government,12.922222,77.545957,Yes,155,19,3,2/14/2026,167,167,Blood Unit,48,0,9/19/2026
+168,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.926883,77.548179,Yes,319,14,11,8/10/2026,168,168,Blood Unit,63,60,9/16/2026
+169,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.035572,77.597956,Yes,307,12,7,9/2/2026,169,169,Operation Theatre,47,22,9/4/2026
+170,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.914875,77.637318,Yes,229,5,4,9/11/2026,170,170,Ventilator,42,10,10/3/2026
+171,Manipal Hospital,Old Airport Road,Multi-Specialty,12.843635,77.660141,Yes,69,9,4,3/20/2026,171,171,Blood Unit,43,16,10/3/2026
+172,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.910568,77.642495,Yes,376,19,13,12/8/2025,172,172,Blood Unit,65,21,9/16/2026
+173,NIMHANS,Hosur Road,Specialty,12.928083,77.595039,Yes,446,17,13,5/14/2026,173,173,Ventilator,11,11,9/15/2026
+174,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.846722,77.657938,Yes,247,9,11,8/15/2026,174,174,Ventilator,8,7,10/2/2026
+175,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.925856,77.550623,Yes,203,3,12,5/16/2026,175,175,Blood Unit,21,2,9/7/2026
+176,Sagar Hospitals,Jayanagar,Multi-Specialty,13.031746,77.543592,Yes,441,16,2,6/18/2026,176,176,Ventilator,40,8,9/15/2026
+177,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.966205,77.748568,Yes,84,27,6,8/30/2026,177,177,Ventilator,40,16,10/4/2026
+178,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.017257,77.594528,Yes,465,9,10,7/21/2026,178,178,Blood Unit,19,5,9/5/2026
+179,Vanivilas Hospital,Kalaseepalyam,Government,12.968018,77.753772,Yes,86,19,8,7/7/2026,179,179,ICU,80,57,9/23/2026
+180,Victoria Hospital,K.R. Market,Government,12.936488,77.620706,Yes,27,13,7,12/7/2025,180,180,Ventilator,27,25,9/12/2026
+181,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.987126,77.551123,Yes,84,25,13,1/8/2026,181,181,Operation Theatre,35,11,9/9/2026
+182,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.937165,77.62431,Yes,418,13,3,2/15/2026,182,182,Emergency Bed,72,43,10/2/2026
+183,ESI Hospital,Rajajinagar,Government,12.995772,77.620921,Yes,392,27,9,2/12/2026,183,183,Blood Unit,23,4,9/8/2026
+184,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.966287,77.749732,Yes,225,15,3,1/26/2026,184,184,Operation Theatre,68,49,9/27/2026
+185,K.C. General Hospital,Malleshwaram,Government,12.908188,77.635546,Yes,331,6,2,8/1/2026,185,185,ICU,61,13,9/16/2026
+186,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.960095,77.698083,Yes,384,12,12,12/3/2025,186,186,Emergency Bed,49,41,9/26/2026
+187,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.996359,77.620044,Yes,240,5,3,12/26/2025,187,187,Emergency Bed,19,5,9/20/2026
+188,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.027441,77.543105,Yes,231,12,14,3/14/2026,188,188,Operation Theatre,56,19,9/19/2026
+189,Manipal Hospital,Old Airport Road,Multi-Specialty,12.932237,77.6769,Yes,180,23,8,3/27/2026,189,189,ICU,73,48,9/13/2026
+190,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.926495,77.593594,Yes,66,28,2,8/18/2026,190,190,Operation Theatre,54,16,9/30/2026
+191,NIMHANS,Hosur Road,Specialty,12.927173,77.68031,Yes,435,6,1,12/8/2025,191,191,Operation Theatre,72,1,9/25/2026
+192,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.020093,77.59816,Yes,230,13,13,9/8/2026,192,192,Operation Theatre,62,43,9/24/2026
+193,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.917403,77.608913,Yes,315,18,6,7/17/2026,193,193,Emergency Bed,72,12,9/5/2026
+194,Sagar Hospitals,Jayanagar,Multi-Specialty,12.939394,77.571866,Yes,452,19,11,8/7/2026,194,194,Ventilator,73,55,9/15/2026
+195,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.959693,77.699858,Yes,452,19,0,11/27/2025,195,195,Ventilator,39,17,9/26/2026
+196,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.955332,77.695586,Yes,410,11,10,4/8/2026,196,196,Ventilator,17,12,9/20/2026
+197,Vanivilas Hospital,Kalaseepalyam,Government,12.967251,77.747046,Yes,356,14,2,7/24/2026,197,197,Blood Unit,35,12,9/18/2026
+198,Victoria Hospital,K.R. Market,Government,12.966534,77.750144,Yes,212,15,14,4/13/2026,198,198,ICU,48,20,9/17/2026
+199,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.00246,77.572673,Yes,417,20,2,9/8/2026,199,199,Emergency Bed,6,6,10/2/2026
+200,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.922259,77.594743,Yes,365,4,8,2/20/2026,200,200,Operation Theatre,6,0,9/18/2026
+201,ESI Hospital,Rajajinagar,Government,12.930285,77.677936,Yes,159,8,3,4/11/2026,201,201,Operation Theatre,18,11,9/27/2026
+202,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.927287,77.679826,Yes,323,17,9,9/11/2026,202,202,Ventilator,41,12,10/3/2026
+203,K.C. General Hospital,Malleshwaram,Government,13.034962,77.597795,Yes,23,8,9,6/18/2026,203,203,Blood Unit,8,1,10/3/2026
+204,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.927113,77.592116,Yes,81,2,15,2/26/2026,204,204,Blood Unit,32,7,9/12/2026
+205,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.000533,77.571161,Yes,137,18,11,8/29/2026,205,205,Emergency Bed,20,19,9/30/2026
+206,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.009894,77.691338,Yes,29,16,2,4/27/2026,206,206,Blood Unit,53,51,9/4/2026
+207,Manipal Hospital,Old Airport Road,Multi-Specialty,12.913534,77.482235,Yes,347,15,9,8/7/2026,207,207,Emergency Bed,28,22,9/29/2026
+208,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.003167,77.693598,Yes,430,21,14,4/2/2026,208,208,Ventilator,37,29,9/13/2026
+209,NIMHANS,Hosur Road,Specialty,12.977894,77.637647,Yes,243,20,12,1/9/2026,209,209,Operation Theatre,14,14,9/26/2026
+210,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.977566,77.639282,Yes,193,9,10,7/10/2026,210,210,Ventilator,59,16,9/29/2026
+211,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.978484,77.637712,Yes,281,8,11,4/8/2026,211,211,Ventilator,14,12,10/3/2026
+212,Sagar Hospitals,Jayanagar,Multi-Specialty,12.92289,77.590972,Yes,121,7,4,8/27/2026,212,212,Operation Theatre,53,21,10/3/2026
+213,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.00711,77.571924,Yes,257,26,14,12/19/2025,213,213,Ventilator,38,11,9/20/2026
+214,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.993914,77.554018,Yes,97,16,2,2/6/2026,214,214,Operation Theatre,13,3,9/15/2026
+215,Vanivilas Hospital,Kalaseepalyam,Government,12.912651,77.641271,Yes,322,3,11,1/18/2026,215,215,ICU,55,41,9/19/2026
+216,Victoria Hospital,K.R. Market,Government,12.976883,77.640415,Yes,49,13,9,8/26/2026,216,216,ICU,18,17,9/10/2026
+217,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.97932,77.640857,Yes,256,20,1,2/16/2026,217,217,ICU,60,39,9/14/2026
+218,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.915315,77.481572,Yes,263,18,4,9/3/2026,218,218,Operation Theatre,18,8,10/1/2026
+219,ESI Hospital,Rajajinagar,Government,12.908428,77.642093,Yes,195,24,2,1/19/2026,219,219,Emergency Bed,9,1,9/16/2026
+220,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.999813,77.572561,Yes,244,18,5,4/1/2026,220,220,Operation Theatre,37,1,9/6/2026
+221,K.C. General Hospital,Malleshwaram,Government,12.928843,77.545899,Yes,416,12,1,11/15/2025,221,221,ICU,68,0,9/5/2026
+222,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.987527,77.549756,Yes,367,14,9,5/28/2026,222,222,Operation Theatre,9,4,9/30/2026
+223,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.923667,77.594462,Yes,92,13,9,3/18/2026,223,223,Operation Theatre,47,36,10/4/2026
+224,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.92576,77.597304,Yes,178,19,12,11/9/2025,224,224,Operation Theatre,70,61,9/21/2026
+225,Manipal Hospital,Old Airport Road,Multi-Specialty,12.993505,77.554361,Yes,444,25,2,11/8/2025,225,225,Emergency Bed,56,34,9/27/2026
+226,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.930468,77.674546,Yes,178,7,6,4/13/2026,226,226,Operation Theatre,5,5,9/8/2026
+227,NIMHANS,Hosur Road,Specialty,12.939136,77.579,Yes,99,4,9,8/14/2026,227,227,Emergency Bed,66,45,9/24/2026
+228,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.000167,77.622681,Yes,472,18,1,4/15/2026,228,228,Operation Theatre,43,3,9/14/2026
+229,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.925778,77.591034,Yes,112,28,5,2/22/2026,229,229,Ventilator,16,10,10/2/2026
+230,Sagar Hospitals,Jayanagar,Multi-Specialty,12.844487,77.661611,Yes,141,16,9,2/17/2026,230,230,Ventilator,63,25,9/29/2026
+231,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.036072,77.595476,Yes,434,27,15,6/27/2026,231,231,Emergency Bed,75,49,9/13/2026
+232,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.926926,77.547363,Yes,245,16,9,3/23/2026,232,232,Ventilator,29,22,9/22/2026
+233,Vanivilas Hospital,Kalaseepalyam,Government,12.99822,77.62373,Yes,438,8,4,5/29/2026,233,233,Ventilator,18,15,10/2/2026
+234,Victoria Hospital,K.R. Market,Government,12.846329,77.663193,Yes,303,5,3,5/12/2026,234,234,ICU,61,8,10/3/2026
+235,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.980505,77.638982,Yes,483,18,4,2/23/2026,235,235,Emergency Bed,29,23,9/16/2026
+236,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.981971,77.638576,Yes,250,30,11,9/21/2026,236,236,Operation Theatre,35,24,10/2/2026
+237,ESI Hospital,Rajajinagar,Government,12.926826,77.678416,Yes,140,14,2,3/27/2026,237,237,Ventilator,74,63,9/17/2026
+238,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.032026,77.600447,Yes,449,24,10,7/22/2026,238,238,Emergency Bed,62,2,9/24/2026
+239,K.C. General Hospital,Malleshwaram,Government,12.921306,77.597139,Yes,261,24,4,2/6/2026,239,239,Ventilator,12,12,9/11/2026
+240,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.912523,77.642147,Yes,29,10,6,7/20/2026,240,240,Operation Theatre,10,1,9/28/2026
+241,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.023122,77.597671,Yes,236,5,9,6/5/2026,241,241,Operation Theatre,71,68,9/30/2026
+242,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.913575,77.608008,Yes,347,27,14,9/2/2026,242,242,ICU,79,9,10/3/2026
+243,Manipal Hospital,Old Airport Road,Multi-Specialty,12.937894,77.624499,Yes,294,2,7,7/23/2026,243,243,Operation Theatre,23,20,10/4/2026
+244,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.916034,77.611018,Yes,143,20,13,7/1/2026,244,244,Blood Unit,65,5,9/27/2026
+245,NIMHANS,Hosur Road,Specialty,12.978588,77.639685,Yes,289,19,0,3/19/2026,245,245,Emergency Bed,21,5,9/14/2026
+246,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.937948,77.574095,Yes,211,10,0,4/5/2026,246,246,Ventilator,11,1,9/20/2026
+247,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.977158,77.642664,Yes,341,5,10,7/28/2026,247,247,Blood Unit,26,2,9/8/2026
+248,Sagar Hospitals,Jayanagar,Multi-Specialty,12.844018,77.658908,Yes,349,7,14,2/1/2026,248,248,Emergency Bed,18,15,9/15/2026
+249,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.005992,77.567405,Yes,417,16,1,5/7/2026,249,249,Emergency Bed,33,12,9/21/2026
+250,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.02435,77.537596,Yes,41,12,9,1/14/2026,250,250,Operation Theatre,48,20,10/1/2026
+251,Vanivilas Hospital,Kalaseepalyam,Government,13.010913,77.695344,Yes,149,3,6,5/11/2026,251,251,Blood Unit,78,17,9/24/2026
+252,Victoria Hospital,K.R. Market,Government,12.928397,77.543182,Yes,355,12,8,8/2/2026,252,252,Emergency Bed,32,11,9/24/2026
+253,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.924996,77.546,Yes,245,30,12,4/14/2026,253,253,Emergency Bed,13,4,9/30/2026
+254,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.00347,77.57088,Yes,493,27,8,8/23/2026,254,254,ICU,58,44,9/23/2026
+255,ESI Hospital,Rajajinagar,Government,12.927031,77.67922,Yes,441,7,9,4/23/2026,255,255,ICU,75,56,9/27/2026
+256,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.931841,77.625787,Yes,176,16,13,7/11/2026,256,256,Emergency Bed,79,17,10/1/2026
+257,K.C. General Hospital,Malleshwaram,Government,12.910412,77.635239,Yes,465,13,13,5/17/2026,257,257,ICU,53,1,9/6/2026
+258,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.8418,77.6613,Yes,206,18,5,9/19/2026,258,258,Emergency Bed,67,0,10/4/2026
+259,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.927789,77.595225,Yes,244,3,4,8/31/2026,259,259,Emergency Bed,27,22,9/14/2026
+260,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.038028,77.595931,Yes,216,20,1,11/29/2025,260,260,Ventilator,80,53,9/12/2026
+261,Manipal Hospital,Old Airport Road,Multi-Specialty,12.926432,77.597391,Yes,210,16,2,12/15/2025,261,261,ICU,65,26,9/30/2026
+262,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.925236,77.592984,Yes,352,10,7,8/7/2026,262,262,Blood Unit,39,28,9/21/2026
+263,NIMHANS,Hosur Road,Specialty,12.971685,77.749892,Yes,218,19,3,5/23/2026,263,263,ICU,35,2,9/15/2026
+264,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.960732,77.695117,Yes,333,11,15,6/24/2026,264,264,Operation Theatre,28,19,9/4/2026
+265,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.932286,77.621092,Yes,108,30,14,8/21/2026,265,265,Ventilator,16,11,9/21/2026
+266,Sagar Hospitals,Jayanagar,Multi-Specialty,12.992343,77.554676,Yes,301,19,9,5/4/2026,266,266,Blood Unit,5,1,9/28/2026
+267,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.005194,77.574319,Yes,346,7,11,1/17/2026,267,267,Blood Unit,20,3,9/15/2026
+268,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.032771,77.594608,Yes,91,9,15,9/21/2026,268,268,Blood Unit,51,32,9/27/2026
+269,Vanivilas Hospital,Kalaseepalyam,Government,12.925932,77.545751,Yes,431,19,4,11/25/2025,269,269,ICU,64,35,10/3/2026
+270,Victoria Hospital,K.R. Market,Government,12.974926,77.639985,Yes,387,25,15,1/8/2026,270,270,Emergency Bed,29,25,9/30/2026
+271,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.932553,77.680987,Yes,57,6,10,11/10/2025,271,271,Operation Theatre,65,22,9/29/2026
+272,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.978,77.642241,Yes,196,6,5,7/30/2026,272,272,Emergency Bed,10,10,9/23/2026
+273,ESI Hospital,Rajajinagar,Government,12.930423,77.681346,Yes,445,5,4,5/2/2026,273,273,ICU,41,27,9/26/2026
+274,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.000796,77.574378,Yes,135,13,9,8/25/2026,274,274,Blood Unit,47,29,10/3/2026
+275,K.C. General Hospital,Malleshwaram,Government,12.95667,77.701051,Yes,160,6,9,11/24/2025,275,275,Emergency Bed,18,17,9/29/2026
+276,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.016347,77.597928,Yes,323,20,4,7/9/2026,276,276,Emergency Bed,25,15,9/18/2026
+277,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.99374,77.553509,Yes,442,29,0,8/24/2026,277,277,Emergency Bed,19,7,9/11/2026
+278,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.848788,77.662368,Yes,155,22,6,12/16/2025,278,278,Blood Unit,61,37,9/24/2026
+279,Manipal Hospital,Old Airport Road,Multi-Specialty,12.931345,77.674642,Yes,475,22,9,11/10/2025,279,279,ICU,58,47,9/13/2026
+280,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.916464,77.612538,Yes,370,14,9,2/14/2026,280,280,ICU,46,7,9/24/2026
+281,NIMHANS,Hosur Road,Specialty,12.979909,77.638065,Yes,232,17,14,6/22/2026,281,281,Emergency Bed,34,15,9/11/2026
+282,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.991853,77.551501,Yes,387,12,11,3/14/2026,282,282,ICU,57,24,9/6/2026
+283,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.927085,77.59392,Yes,74,12,7,2/8/2026,283,283,Emergency Bed,33,30,9/16/2026
+284,Sagar Hospitals,Jayanagar,Multi-Specialty,12.93334,77.622483,Yes,69,3,9,3/22/2026,284,284,Emergency Bed,67,55,9/30/2026
+285,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.928386,77.681322,Yes,101,28,10,12/13/2025,285,285,Blood Unit,32,29,9/29/2026
+286,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.988519,77.550275,Yes,283,16,15,4/30/2026,286,286,Ventilator,54,8,9/20/2026
+287,Vanivilas Hospital,Kalaseepalyam,Government,12.937785,77.578562,Yes,278,16,7,6/16/2026,287,287,Ventilator,29,8,9/28/2026
+288,Victoria Hospital,K.R. Market,Government,12.912923,77.479404,Yes,273,21,15,5/11/2026,288,288,ICU,47,2,9/12/2026
+289,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.015665,77.59366,Yes,88,30,8,3/31/2026,289,289,Emergency Bed,77,35,9/30/2026
+290,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.005927,77.694205,Yes,311,19,6,4/2/2026,290,290,Operation Theatre,19,14,9/21/2026
+291,ESI Hospital,Rajajinagar,Government,13.017909,77.595891,Yes,250,26,8,11/19/2025,291,291,Ventilator,26,7,9/6/2026
+292,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.932229,77.621273,Yes,211,27,10,12/23/2025,292,292,Blood Unit,42,10,9/9/2026
+293,K.C. General Hospital,Malleshwaram,Government,12.92754,77.544392,Yes,280,14,1,9/11/2026,293,293,Blood Unit,26,17,9/7/2026
+294,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.842296,77.658864,Yes,262,18,14,7/20/2026,294,294,Emergency Bed,34,26,9/7/2026
+295,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.995118,77.623451,Yes,183,7,12,11/23/2025,295,295,Operation Theatre,71,27,9/16/2026
+296,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.91735,77.610159,Yes,280,19,15,12/20/2025,296,296,Operation Theatre,65,35,10/4/2026
+297,Manipal Hospital,Old Airport Road,Multi-Specialty,12.916399,77.606233,Yes,189,23,3,3/5/2026,297,297,ICU,59,15,9/24/2026
+298,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.912561,77.48619,Yes,466,24,0,12/3/2025,298,298,Blood Unit,60,14,9/6/2026
+299,NIMHANS,Hosur Road,Specialty,12.939724,77.576245,Yes,417,20,7,9/8/2026,299,299,ICU,80,73,9/6/2026
+300,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.913944,77.483194,Yes,389,21,12,7/21/2026,300,300,Operation Theatre,5,0,10/3/2026
+301,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,13.032053,77.600586,Yes,76,8,0,2/21/2026,301,301,Blood Unit,65,4,9/21/2026
+302,Sagar Hospitals,Jayanagar,Multi-Specialty,12.99035,77.552304,Yes,124,15,15,9/3/2026,302,302,Operation Theatre,72,61,9/9/2026
+303,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.925149,77.594287,Yes,359,17,12,4/27/2026,303,303,Operation Theatre,17,15,9/27/2026
+304,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.003177,77.571165,Yes,299,13,8,11/26/2025,304,304,Blood Unit,15,0,9/12/2026
+305,Vanivilas Hospital,Kalaseepalyam,Government,12.939138,77.572972,Yes,305,11,7,5/5/2026,305,305,ICU,57,8,9/23/2026
+306,Victoria Hospital,K.R. Market,Government,12.918239,77.611622,Yes,270,12,15,4/9/2026,306,306,ICU,42,41,10/2/2026
+307,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.02307,77.599163,Yes,160,11,3,12/15/2025,307,307,Operation Theatre,7,4,9/29/2026
+308,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.018638,77.600641,Yes,439,13,4,5/9/2026,308,308,Blood Unit,63,3,9/20/2026
+309,ESI Hospital,Rajajinagar,Government,12.843501,77.661913,Yes,197,16,8,2/1/2026,309,309,ICU,64,51,9/29/2026
+310,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.025617,77.540309,Yes,497,19,8,7/26/2026,310,310,Operation Theatre,52,45,9/14/2026
+311,K.C. General Hospital,Malleshwaram,Government,12.936125,77.625195,Yes,144,3,7,11/12/2025,311,311,Emergency Bed,5,3,9/6/2026
+312,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.03222,77.596306,Yes,387,17,3,7/26/2026,312,312,Blood Unit,47,2,9/25/2026
+313,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.973516,77.753723,Yes,100,15,15,2/2/2026,313,313,Ventilator,59,44,9/4/2026
+314,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.030047,77.538298,Yes,166,22,1,8/20/2026,314,314,Blood Unit,74,26,9/9/2026
+315,Manipal Hospital,Old Airport Road,Multi-Specialty,12.911958,77.484909,Yes,455,3,5,3/5/2026,315,315,Blood Unit,15,10,9/11/2026
+316,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.006971,77.567191,Yes,448,14,15,7/1/2026,316,316,Blood Unit,12,10,9/23/2026
+317,NIMHANS,Hosur Road,Specialty,12.919614,77.606174,Yes,310,21,3,4/16/2026,317,317,Emergency Bed,11,6,9/23/2026
+318,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.916235,77.61123,Yes,288,17,4,1/19/2026,318,318,Blood Unit,64,5,9/23/2026
+319,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.909783,77.641371,Yes,189,7,14,5/26/2026,319,319,ICU,51,41,9/17/2026
+320,Sagar Hospitals,Jayanagar,Multi-Specialty,12.999613,77.569597,Yes,171,20,6,7/7/2026,320,320,Blood Unit,13,11,9/10/2026
+321,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.009616,77.695122,Yes,64,14,3,7/2/2026,321,321,ICU,31,21,9/27/2026
+322,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.92482,77.597287,Yes,23,10,12,6/6/2026,322,322,Emergency Bed,74,61,9/11/2026
+323,Vanivilas Hospital,Kalaseepalyam,Government,12.91363,77.642532,Yes,174,20,0,5/24/2026,323,323,ICU,79,28,9/24/2026
+324,Victoria Hospital,K.R. Market,Government,12.927042,77.543297,Yes,80,16,9,7/15/2026,324,324,Ventilator,50,32,9/13/2026
+325,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.008489,77.698385,Yes,474,24,9,8/5/2026,325,325,Ventilator,59,3,10/2/2026
+326,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.91554,77.607867,Yes,88,17,4,2/14/2026,326,326,Ventilator,52,28,9/19/2026
+327,ESI Hospital,Rajajinagar,Government,12.924827,77.547194,Yes,261,26,6,5/31/2026,327,327,Blood Unit,69,15,9/19/2026
+328,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.978604,77.641025,Yes,205,4,3,9/3/2026,328,328,Blood Unit,73,37,9/20/2026
+329,K.C. General Hospital,Malleshwaram,Government,13.022823,77.594417,Yes,294,6,5,4/20/2026,329,329,Emergency Bed,52,12,9/6/2026
+330,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.997535,77.621442,Yes,387,20,15,8/19/2026,330,330,Emergency Bed,63,10,9/22/2026
+331,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.997564,77.616445,Yes,87,18,13,2/13/2026,331,331,Ventilator,27,2,10/1/2026
+332,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.910562,77.482699,Yes,433,11,0,3/16/2026,332,332,Ventilator,26,3,9/12/2026
+333,Manipal Hospital,Old Airport Road,Multi-Specialty,12.961632,77.699366,Yes,316,4,1,3/2/2026,333,333,Operation Theatre,23,4,9/7/2026
+334,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.927103,77.547129,Yes,50,30,2,2/5/2026,334,334,Blood Unit,31,1,9/25/2026
+335,NIMHANS,Hosur Road,Specialty,12.843497,77.65764,Yes,89,26,13,3/27/2026,335,335,Blood Unit,58,8,9/19/2026
+336,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.006588,77.698337,Yes,213,14,2,1/1/2026,336,336,Operation Theatre,49,28,9/11/2026
+337,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.926228,77.592582,Yes,111,19,12,1/7/2026,337,337,Ventilator,7,3,10/2/2026
+338,Sagar Hospitals,Jayanagar,Multi-Specialty,12.926823,77.591582,Yes,21,26,0,5/5/2026,338,338,ICU,7,5,9/21/2026
+339,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.912988,77.639256,Yes,292,14,7,5/31/2026,339,339,Ventilator,79,41,9/19/2026
+340,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.910369,77.637105,Yes,499,30,3,9/18/2026,340,340,Blood Unit,80,70,9/20/2026
+341,Vanivilas Hospital,Kalaseepalyam,Government,12.931319,77.68189,Yes,475,2,7,6/21/2026,341,341,Ventilator,63,16,9/6/2026
+342,Victoria Hospital,K.R. Market,Government,12.975207,77.637069,Yes,326,23,1,6/1/2026,342,342,ICU,44,16,9/27/2026
+343,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.844418,77.658075,Yes,131,26,1,7/25/2026,343,343,Ventilator,66,36,9/10/2026
+344,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.001948,77.617873,Yes,489,25,10,12/13/2025,344,344,ICU,11,5,9/25/2026
+345,ESI Hospital,Rajajinagar,Government,12.988895,77.55601,Yes,358,18,7,3/7/2026,345,345,ICU,63,20,9/12/2026
+346,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.914801,77.610554,Yes,322,30,5,11/18/2025,346,346,Ventilator,73,23,9/29/2026
+347,K.C. General Hospital,Malleshwaram,Government,12.930847,77.674775,Yes,196,22,12,1/9/2026,347,347,ICU,24,7,10/1/2026
+348,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.99257,77.552266,Yes,173,14,5,1/2/2026,348,348,Ventilator,10,9,9/30/2026
+349,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.939528,77.572803,Yes,459,24,4,2/9/2026,349,349,Ventilator,61,23,9/29/2026
+350,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.845699,77.663942,Yes,305,18,4,3/20/2026,350,350,Blood Unit,31,2,9/13/2026
+351,Manipal Hospital,Old Airport Road,Multi-Specialty,13.03384,77.595642,Yes,60,16,11,8/18/2026,351,351,Ventilator,45,9,9/23/2026
+352,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.021397,77.594324,Yes,157,14,1,8/28/2026,352,352,Blood Unit,62,62,9/29/2026
+353,NIMHANS,Hosur Road,Specialty,13.030437,77.540701,Yes,363,19,6,2/1/2026,353,353,Ventilator,73,15,9/5/2026
+354,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.030956,77.538664,Yes,485,2,6,6/29/2026,354,354,Operation Theatre,8,7,9/10/2026
+355,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.937175,77.626535,Yes,488,9,6,3/15/2026,355,355,Operation Theatre,23,10,9/30/2026
+356,Sagar Hospitals,Jayanagar,Multi-Specialty,13.036217,77.599204,Yes,214,16,11,4/30/2026,356,356,Blood Unit,5,4,9/24/2026
+357,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.957977,77.700462,Yes,258,5,15,4/24/2026,357,357,Operation Theatre,42,18,9/4/2026
+358,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.026966,77.539311,Yes,308,29,7,7/22/2026,358,358,ICU,78,72,9/11/2026
+359,Vanivilas Hospital,Kalaseepalyam,Government,12.967886,77.753378,Yes,316,25,13,5/6/2026,359,359,Ventilator,61,44,10/1/2026
+360,Victoria Hospital,K.R. Market,Government,12.92257,77.59164,Yes,311,28,7,1/22/2026,360,360,Emergency Bed,66,17,9/13/2026
+361,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.020837,77.598279,Yes,151,26,15,11/10/2025,361,361,Emergency Bed,75,39,10/4/2026
+362,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.941287,77.576862,Yes,200,7,4,12/29/2025,362,362,Blood Unit,56,53,9/27/2026
+363,ESI Hospital,Rajajinagar,Government,12.939072,77.578115,Yes,348,3,1,8/27/2026,363,363,Ventilator,62,5,9/24/2026
+364,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.847315,77.659499,Yes,451,22,7,8/31/2026,364,364,Blood Unit,12,10,9/28/2026
+365,K.C. General Hospital,Malleshwaram,Government,12.921073,77.593846,Yes,211,3,15,1/28/2026,365,365,Blood Unit,79,28,9/9/2026
+366,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.965853,77.750313,Yes,26,2,8,1/3/2026,366,366,ICU,40,1,10/2/2026
+367,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.912737,77.612605,Yes,365,15,5,8/11/2026,367,367,Operation Theatre,73,11,9/18/2026
+368,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.935395,77.622428,Yes,337,18,8,4/6/2026,368,368,ICU,55,31,9/24/2026
+369,Manipal Hospital,Old Airport Road,Multi-Specialty,12.961459,77.694032,Yes,227,16,7,6/11/2026,369,369,Emergency Bed,70,46,9/22/2026
+370,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.918072,77.612883,Yes,354,29,1,8/18/2026,370,370,Operation Theatre,23,11,9/22/2026
+371,NIMHANS,Hosur Road,Specialty,13.006034,77.695422,Yes,48,22,0,7/9/2026,371,371,Emergency Bed,52,18,9/23/2026
+372,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.978399,77.640271,Yes,421,12,3,1/7/2026,372,372,Ventilator,49,28,9/7/2026
+373,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.843038,77.66341,Yes,374,30,15,5/19/2026,373,373,Emergency Bed,76,27,9/11/2026
+374,Sagar Hospitals,Jayanagar,Multi-Specialty,12.848593,77.661675,Yes,163,30,1,7/5/2026,374,374,Operation Theatre,61,51,9/20/2026
+375,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.987125,77.550657,Yes,93,26,12,8/26/2026,375,375,ICU,41,27,9/11/2026
+376,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.9139,77.608024,Yes,447,29,12,1/1/2026,376,376,ICU,58,53,9/16/2026
+377,Vanivilas Hospital,Kalaseepalyam,Government,12.990071,77.554918,Yes,424,24,2,1/21/2026,377,377,ICU,16,6,9/25/2026
+378,Victoria Hospital,K.R. Market,Government,12.92193,77.546297,Yes,449,4,10,11/29/2025,378,378,Blood Unit,65,42,10/2/2026
+379,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.010751,77.693611,Yes,344,10,14,1/26/2026,379,379,Operation Theatre,80,11,10/4/2026
+380,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.034646,77.600529,Yes,241,7,12,8/22/2026,380,380,Ventilator,57,26,9/29/2026
+381,ESI Hospital,Rajajinagar,Government,12.918984,77.611805,Yes,62,10,4,3/24/2026,381,381,Operation Theatre,76,72,9/10/2026
+382,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.926917,77.592333,Yes,74,4,0,4/30/2026,382,382,ICU,22,5,9/8/2026
+383,K.C. General Hospital,Malleshwaram,Government,12.910479,77.637058,Yes,87,4,5,2/26/2026,383,383,Ventilator,53,35,9/19/2026
+384,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.912056,77.639,Yes,72,2,2,4/6/2026,384,384,Ventilator,10,9,9/25/2026
+385,Mallige Medical Centre,Rajajinagar,Multi-Specialty,13.016345,77.597584,Yes,186,29,12,9/28/2026,385,385,Blood Unit,68,59,9/27/2026
+386,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.91591,77.612333,Yes,391,30,7,12/16/2025,386,386,Emergency Bed,8,2,9/26/2026
+387,Manipal Hospital,Old Airport Road,Multi-Specialty,12.995357,77.619046,Yes,91,10,9,5/20/2026,387,387,Operation Theatre,43,7,9/14/2026
+388,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.938767,77.572338,Yes,161,15,9,1/30/2026,388,388,Operation Theatre,41,11,9/19/2026
+389,NIMHANS,Hosur Road,Specialty,12.977289,77.644354,Yes,389,22,15,12/4/2025,389,389,Emergency Bed,36,7,9/10/2026
+390,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.027663,77.537084,Yes,23,14,10,11/21/2025,390,390,Operation Theatre,40,4,9/15/2026
+391,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,13.009433,77.693636,Yes,191,15,4,5/4/2026,391,391,Blood Unit,51,30,9/16/2026
+392,Sagar Hospitals,Jayanagar,Multi-Specialty,12.991826,77.554562,Yes,265,12,5,3/15/2026,392,392,Ventilator,60,40,9/13/2026
+393,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.989332,77.55456,Yes,271,20,7,4/21/2026,393,393,Emergency Bed,65,47,9/18/2026
+394,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.005242,77.697287,Yes,206,5,6,12/5/2025,394,394,Emergency Bed,78,33,9/29/2026
+395,Vanivilas Hospital,Kalaseepalyam,Government,13.017039,77.598941,Yes,33,25,14,6/19/2026,395,395,Emergency Bed,79,18,9/24/2026
+396,Victoria Hospital,K.R. Market,Government,12.913981,77.64155,Yes,55,28,13,1/22/2026,396,396,ICU,64,45,9/29/2026
+397,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.926067,77.591736,Yes,357,6,13,3/25/2026,397,397,Ventilator,11,5,9/21/2026
+398,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.977993,77.641583,Yes,318,14,13,12/30/2025,398,398,Emergency Bed,50,18,9/25/2026
+399,ESI Hospital,Rajajinagar,Government,12.847526,77.659076,Yes,478,27,2,8/10/2026,399,399,Emergency Bed,72,65,9/28/2026
+400,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.037061,77.59584,Yes,351,21,1,12/20/2025,400,400,Emergency Bed,28,19,9/10/2026
+401,K.C. General Hospital,Malleshwaram,Government,13.010734,77.693653,Yes,427,15,3,9/29/2026,401,401,Blood Unit,26,10,9/7/2026
+402,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.93327,77.624585,Yes,285,19,7,2/18/2026,402,402,Ventilator,45,17,9/13/2026
+403,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.924629,77.548979,Yes,321,24,4,4/11/2026,403,403,Emergency Bed,51,34,9/16/2026
+404,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.969662,77.748263,Yes,491,4,3,7/24/2026,404,404,ICU,50,0,9/30/2026
+405,Manipal Hospital,Old Airport Road,Multi-Specialty,12.923995,77.546443,Yes,125,18,15,4/9/2026,405,405,Ventilator,71,47,9/10/2026
+406,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.938381,77.576776,Yes,251,12,2,5/4/2026,406,406,Operation Theatre,67,43,9/5/2026
+407,NIMHANS,Hosur Road,Specialty,12.847681,77.657121,Yes,454,12,3,7/12/2026,407,407,Emergency Bed,25,6,9/30/2026
+408,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,13.035928,77.597415,Yes,189,19,13,2/10/2026,408,408,ICU,69,24,9/9/2026
+409,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,13.038182,77.598038,Yes,115,22,13,3/16/2026,409,409,Blood Unit,76,67,9/7/2026
+410,Sagar Hospitals,Jayanagar,Multi-Specialty,12.971699,77.752965,Yes,250,20,13,3/19/2026,410,410,Blood Unit,73,14,9/21/2026
+411,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.971438,77.747546,Yes,405,24,2,12/13/2025,411,411,Emergency Bed,63,14,9/8/2026
+412,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.937596,77.624795,Yes,207,12,6,2/12/2026,412,412,Emergency Bed,21,15,9/23/2026
+413,Vanivilas Hospital,Kalaseepalyam,Government,12.933299,77.627401,Yes,290,22,10,12/3/2025,413,413,Ventilator,44,8,9/8/2026
+414,Victoria Hospital,K.R. Market,Government,13.00789,77.695696,Yes,198,13,14,11/22/2025,414,414,Blood Unit,61,33,9/10/2026
+415,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.00601,77.572548,Yes,172,21,2,7/28/2026,415,415,ICU,48,45,9/25/2026
+416,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.987943,77.551443,Yes,113,13,4,1/16/2026,416,416,Emergency Bed,8,3,9/30/2026
+417,ESI Hospital,Rajajinagar,Government,13.006346,77.692103,Yes,216,15,5,1/28/2026,417,417,ICU,23,9,9/30/2026
+418,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.021147,77.597962,Yes,108,19,5,1/27/2026,418,418,ICU,31,5,9/21/2026
+419,K.C. General Hospital,Malleshwaram,Government,12.913722,77.608617,Yes,250,21,1,4/4/2026,419,419,Emergency Bed,19,0,9/10/2026
+420,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.969677,77.747461,Yes,216,19,15,3/9/2026,420,420,Operation Theatre,66,5,9/28/2026
+421,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.940925,77.577719,Yes,270,7,2,12/19/2025,421,421,Emergency Bed,18,16,9/16/2026
+422,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.972167,77.747664,Yes,36,10,7,1/2/2026,422,422,Operation Theatre,12,1,9/5/2026
+423,Manipal Hospital,Old Airport Road,Multi-Specialty,12.913946,77.609759,Yes,400,26,15,12/27/2025,423,423,Emergency Bed,37,4,9/25/2026
+424,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.994906,77.616914,Yes,416,19,11,12/31/2025,424,424,Emergency Bed,6,6,10/1/2026
+425,NIMHANS,Hosur Road,Specialty,12.84728,77.659731,Yes,131,15,3,5/31/2026,425,425,Blood Unit,31,12,9/29/2026
+426,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.919598,77.606358,Yes,154,13,2,2/22/2026,426,426,Emergency Bed,49,5,9/30/2026
+427,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.937405,77.622396,Yes,435,25,11,11/26/2025,427,427,Blood Unit,40,22,9/23/2026
+428,Sagar Hospitals,Jayanagar,Multi-Specialty,12.927728,77.675514,Yes,125,28,6,9/4/2026,428,428,Blood Unit,25,24,9/11/2026
+429,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.912907,77.481249,Yes,295,7,10,5/8/2026,429,429,Blood Unit,35,4,10/1/2026
+430,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.917182,77.613719,Yes,283,30,3,7/27/2026,430,430,Emergency Bed,79,67,9/28/2026
+431,Vanivilas Hospital,Kalaseepalyam,Government,12.93375,77.68234,Yes,463,22,4,7/29/2026,431,431,Ventilator,29,5,9/6/2026
+432,Victoria Hospital,K.R. Market,Government,13.03297,77.595577,Yes,146,26,12,1/27/2026,432,432,Emergency Bed,73,12,9/5/2026
+433,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.925619,77.59195,Yes,232,14,14,8/27/2026,433,433,Blood Unit,32,30,9/23/2026
+434,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.977623,77.642798,Yes,375,30,11,2/14/2026,434,434,ICU,80,56,9/13/2026
+435,ESI Hospital,Rajajinagar,Government,12.940218,77.57102,Yes,416,29,2,2/12/2026,435,435,ICU,18,11,9/22/2026
+436,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.928301,77.549165,Yes,223,8,13,6/18/2026,436,436,ICU,59,32,9/27/2026
+437,K.C. General Hospital,Malleshwaram,Government,12.939748,77.577627,Yes,192,19,4,12/19/2025,437,437,Emergency Bed,57,48,9/24/2026
+438,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.943906,77.578153,Yes,410,3,1,8/15/2026,438,438,Operation Theatre,20,3,9/18/2026
+439,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.90773,77.642335,Yes,100,16,14,10/4/2026,439,439,Operation Theatre,22,11,9/12/2026
+440,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.928019,77.679909,Yes,87,30,9,7/15/2026,440,440,Blood Unit,41,2,10/2/2026
+441,Manipal Hospital,Old Airport Road,Multi-Specialty,12.955847,77.696283,Yes,62,13,5,9/8/2026,441,441,Operation Theatre,46,7,9/22/2026
+442,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.008005,77.696808,Yes,406,9,13,8/19/2026,442,442,Operation Theatre,41,38,9/11/2026
+443,NIMHANS,Hosur Road,Specialty,12.931209,77.624314,Yes,87,20,7,1/12/2026,443,443,Operation Theatre,44,14,9/17/2026
+444,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.907674,77.640465,Yes,438,5,13,7/29/2026,444,444,Ventilator,57,54,9/21/2026
+445,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.938167,77.574065,Yes,394,27,3,8/13/2026,445,445,Emergency Bed,29,28,9/8/2026
+446,Sagar Hospitals,Jayanagar,Multi-Specialty,12.98994,77.551394,Yes,215,26,4,11/10/2025,446,446,Ventilator,65,22,10/4/2026
+447,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.921547,77.594306,Yes,332,22,5,2/21/2026,447,447,Emergency Bed,67,50,9/20/2026
+448,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.927279,77.547825,Yes,97,15,14,6/15/2026,448,448,Emergency Bed,71,15,9/30/2026
+449,Vanivilas Hospital,Kalaseepalyam,Government,12.981573,77.63792,Yes,83,20,12,4/8/2026,449,449,Operation Theatre,55,44,9/16/2026
+450,Victoria Hospital,K.R. Market,Government,12.928916,77.675519,Yes,161,22,2,5/30/2026,450,450,ICU,18,2,9/23/2026
+451,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.020408,77.598569,Yes,165,26,0,5/3/2026,451,451,Ventilator,30,6,9/15/2026
+452,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.028142,77.540076,Yes,402,14,9,11/8/2025,452,452,Emergency Bed,56,14,9/8/2026
+453,ESI Hospital,Rajajinagar,Government,12.84747,77.66255,Yes,142,17,12,8/8/2026,453,453,Operation Theatre,59,17,9/10/2026
+454,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.035797,77.597751,Yes,290,30,0,4/3/2026,454,454,Blood Unit,79,34,9/10/2026
+455,K.C. General Hospital,Malleshwaram,Government,12.988056,77.555887,Yes,311,15,11,12/29/2025,455,455,Ventilator,56,30,9/13/2026
+456,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,13.005602,77.574536,Yes,414,4,0,12/8/2025,456,456,Operation Theatre,56,32,9/26/2026
+457,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.97451,77.638526,Yes,492,3,12,1/18/2026,457,457,Operation Theatre,23,3,10/1/2026
+458,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.917629,77.610108,Yes,232,15,12,8/23/2026,458,458,Operation Theatre,37,31,9/27/2026
+459,Manipal Hospital,Old Airport Road,Multi-Specialty,13.019901,77.594021,Yes,62,11,2,1/16/2026,459,459,Emergency Bed,22,3,9/11/2026
+460,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.031795,77.537243,Yes,187,14,2,4/29/2026,460,460,Emergency Bed,11,7,9/13/2026
+461,NIMHANS,Hosur Road,Specialty,12.93224,77.681172,Yes,49,9,2,2/24/2026,461,461,ICU,8,6,9/15/2026
+462,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.934827,77.625371,Yes,178,23,5,8/4/2026,462,462,ICU,46,19,9/15/2026
+463,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.971463,77.751512,Yes,103,17,11,1/10/2026,463,463,Emergency Bed,17,16,9/10/2026
+464,Sagar Hospitals,Jayanagar,Multi-Specialty,13.000264,77.621766,Yes,105,13,4,5/20/2026,464,464,Operation Theatre,68,25,9/25/2026
+465,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.937371,77.620735,Yes,433,15,8,1/9/2026,465,465,Operation Theatre,68,64,9/26/2026
+466,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.976504,77.6446,Yes,341,4,15,2/13/2026,466,466,Ventilator,74,69,9/17/2026
+467,Vanivilas Hospital,Kalaseepalyam,Government,12.996881,77.619997,Yes,310,7,11,7/16/2026,467,467,Emergency Bed,7,6,9/6/2026
+468,Victoria Hospital,K.R. Market,Government,12.961287,77.700554,Yes,365,25,3,6/10/2026,468,468,Operation Theatre,20,14,9/24/2026
+469,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.994021,77.62287,Yes,26,9,1,2/5/2026,469,469,Operation Theatre,53,29,10/3/2026
+470,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.924564,77.544001,Yes,496,29,1,12/25/2025,470,470,ICU,9,8,9/13/2026
+471,ESI Hospital,Rajajinagar,Government,12.928196,77.676386,Yes,488,25,10,5/19/2026,471,471,ICU,43,31,9/21/2026
+472,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.978972,77.637755,Yes,364,30,1,7/5/2026,472,472,Ventilator,22,22,9/22/2026
+473,K.C. General Hospital,Malleshwaram,Government,13.038235,77.600851,Yes,225,4,14,5/13/2026,473,473,Emergency Bed,67,62,9/13/2026
+474,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.915218,77.610525,Yes,24,13,6,5/8/2026,474,474,Blood Unit,75,73,9/19/2026
+475,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.916376,77.484917,Yes,144,16,11,12/6/2025,475,475,Blood Unit,65,20,9/18/2026
+476,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.945582,77.577207,Yes,395,30,7,7/19/2026,476,476,Operation Theatre,12,4,9/19/2026
+477,Manipal Hospital,Old Airport Road,Multi-Specialty,12.973259,77.746091,Yes,297,13,0,4/16/2026,477,477,Operation Theatre,80,78,9/13/2026
+478,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.971871,77.74891,Yes,397,25,9,8/12/2026,478,478,Ventilator,50,20,10/3/2026
+479,NIMHANS,Hosur Road,Specialty,13.028239,77.537905,Yes,271,3,4,5/14/2026,479,479,Blood Unit,8,0,9/30/2026
+480,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.974751,77.638652,Yes,452,18,13,3/28/2026,480,480,Ventilator,51,51,9/11/2026
+481,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.915396,77.635579,Yes,68,18,4,11/12/2025,481,481,Emergency Bed,79,43,9/22/2026
+482,Sagar Hospitals,Jayanagar,Multi-Specialty,13.003599,77.695543,Yes,242,23,4,6/5/2026,482,482,Operation Theatre,17,11,9/23/2026
+483,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.914688,77.60862,Yes,430,14,10,4/25/2026,483,483,Ventilator,57,3,9/13/2026
+484,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.909776,77.635497,Yes,123,6,3,7/17/2026,484,484,ICU,36,15,9/14/2026
+485,Vanivilas Hospital,Kalaseepalyam,Government,12.932515,77.624228,Yes,228,5,11,6/20/2026,485,485,Blood Unit,44,5,9/5/2026
+486,Victoria Hospital,K.R. Market,Government,12.910066,77.63702,Yes,81,4,5,5/2/2026,486,486,Ventilator,13,1,9/24/2026
+487,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.84292,77.663053,Yes,95,4,7,4/5/2026,487,487,Emergency Bed,26,17,9/24/2026
+488,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.007108,77.696417,Yes,153,28,5,9/19/2026,488,488,Operation Theatre,9,6,9/16/2026
+489,ESI Hospital,Rajajinagar,Government,13.009837,77.695448,Yes,301,9,3,2/10/2026,489,489,Operation Theatre,70,34,10/4/2026
+490,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.937631,77.621618,Yes,26,3,7,7/30/2026,490,490,Blood Unit,65,2,9/24/2026
+491,K.C. General Hospital,Malleshwaram,Government,13.030589,77.538978,Yes,342,22,2,12/10/2025,491,491,Blood Unit,53,24,9/24/2026
+492,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.912171,77.485502,Yes,31,4,6,11/8/2025,492,492,Emergency Bed,78,62,10/1/2026
+493,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.914074,77.635636,Yes,453,28,10,8/3/2026,493,493,Ventilator,31,31,9/18/2026
+494,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.848738,77.656605,Yes,493,20,13,3/16/2026,494,494,ICU,48,39,9/25/2026
+495,Manipal Hospital,Old Airport Road,Multi-Specialty,12.937836,77.576466,Yes,108,13,6,7/1/2026,495,495,Operation Theatre,51,12,9/19/2026
+496,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.957339,77.700467,Yes,37,21,7,5/6/2026,496,496,Blood Unit,14,3,9/25/2026
+497,NIMHANS,Hosur Road,Specialty,12.940896,77.575406,Yes,51,4,8,3/22/2026,497,497,Emergency Bed,38,19,9/16/2026
+498,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.924354,77.594941,Yes,428,18,7,11/16/2025,498,498,ICU,56,39,9/11/2026
+499,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,13.021959,77.600715,Yes,420,24,11,2/1/2026,499,499,Blood Unit,16,3,9/16/2026
+500,Sagar Hospitals,Jayanagar,Multi-Specialty,13.021851,77.595552,Yes,309,18,10,3/20/2026,500,500,Ventilator,48,4,9/16/2026
+501,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.956539,77.695951,Yes,132,2,8,9/5/2026,501,501,Operation Theatre,72,54,9/28/2026
+502,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.941835,77.577135,Yes,139,7,3,5/31/2026,502,502,Emergency Bed,49,41,9/8/2026
+503,Vanivilas Hospital,Kalaseepalyam,Government,13.033932,77.59953,Yes,489,25,1,6/14/2026,503,503,Blood Unit,43,19,9/21/2026
+504,Victoria Hospital,K.R. Market,Government,12.916872,77.485379,Yes,201,28,5,7/6/2026,504,504,Ventilator,74,25,9/21/2026
+505,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.03654,77.59945,Yes,377,13,0,4/7/2026,505,505,Ventilator,56,39,9/18/2026
+506,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.914609,77.483505,Yes,116,28,15,12/31/2025,506,506,Blood Unit,63,23,9/6/2026
+507,ESI Hospital,Rajajinagar,Government,12.914004,77.606404,Yes,48,9,7,9/24/2026,507,507,Blood Unit,7,2,9/16/2026
+508,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.997824,77.618654,Yes,334,8,4,4/13/2026,508,508,ICU,68,59,9/26/2026
+509,K.C. General Hospital,Malleshwaram,Government,13.00685,77.573654,Yes,185,3,0,7/21/2026,509,509,Blood Unit,73,55,9/5/2026
+510,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.915738,77.480133,Yes,76,29,11,8/28/2026,510,510,Emergency Bed,77,66,9/28/2026
+511,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.927136,77.548097,Yes,320,5,10,5/3/2026,511,511,Operation Theatre,51,9,9/27/2026
+512,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.988092,77.55026,Yes,243,27,15,4/25/2026,512,512,Ventilator,24,13,9/21/2026
+513,Manipal Hospital,Old Airport Road,Multi-Specialty,13.005157,77.571396,Yes,475,21,11,6/12/2026,513,513,Emergency Bed,45,40,9/28/2026
+514,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.916616,77.482027,Yes,395,24,9,7/31/2026,514,514,Ventilator,57,52,9/25/2026
+515,NIMHANS,Hosur Road,Specialty,13.005331,77.57449,Yes,313,14,1,7/3/2026,515,515,Ventilator,25,21,9/15/2026
+516,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.994368,77.55674,Yes,133,22,3,1/23/2026,516,516,Operation Theatre,35,15,10/1/2026
+517,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.923649,77.590422,Yes,197,12,5,11/13/2025,517,517,ICU,24,0,9/27/2026
+518,Sagar Hospitals,Jayanagar,Multi-Specialty,12.980973,77.64216,Yes,393,30,10,2/18/2026,518,518,Operation Theatre,44,31,9/17/2026
+519,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.967922,77.747896,Yes,54,13,8,8/10/2026,519,519,Operation Theatre,60,41,9/6/2026
+520,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.966185,77.749406,Yes,234,7,13,1/25/2026,520,520,ICU,9,2,9/26/2026
+521,Vanivilas Hospital,Kalaseepalyam,Government,13.00581,77.694003,Yes,444,17,7,7/13/2026,521,521,Emergency Bed,22,8,9/9/2026
+522,Victoria Hospital,K.R. Market,Government,12.90819,77.641666,Yes,170,2,10,5/24/2026,522,522,Blood Unit,40,11,9/14/2026
+523,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.931794,77.621861,Yes,212,7,2,12/28/2025,523,523,Operation Theatre,10,0,10/3/2026
+524,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.977104,77.644682,Yes,477,17,0,2/26/2026,524,524,Ventilator,15,9,9/7/2026
+525,ESI Hospital,Rajajinagar,Government,13.004359,77.570374,Yes,47,5,10,6/21/2026,525,525,Operation Theatre,13,5,9/13/2026
+526,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.027274,77.540433,Yes,493,25,8,5/13/2026,526,526,Operation Theatre,16,4,9/27/2026
+527,K.C. General Hospital,Malleshwaram,Government,12.9145,77.606497,Yes,312,19,15,7/18/2026,527,527,Blood Unit,19,16,9/5/2026
+528,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.844087,77.659621,Yes,170,28,15,6/24/2026,528,528,Blood Unit,20,18,9/4/2026
+529,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.931406,77.621867,Yes,169,4,15,8/6/2026,529,529,Ventilator,72,63,9/6/2026
+530,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.918879,77.609868,Yes,478,23,8,8/19/2026,530,530,ICU,16,3,9/10/2026
+531,Manipal Hospital,Old Airport Road,Multi-Specialty,13.0187,77.595768,Yes,215,13,5,2/18/2026,531,531,Ventilator,45,37,9/11/2026
+532,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.843306,77.65992,Yes,135,28,8,12/20/2025,532,532,ICU,54,27,9/28/2026
+533,NIMHANS,Hosur Road,Specialty,12.842409,77.661772,Yes,69,4,11,12/31/2025,533,533,Emergency Bed,23,5,9/28/2026
+534,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.934166,77.679118,Yes,303,3,12,1/10/2026,534,534,Operation Theatre,40,26,9/26/2026
+535,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.934125,77.679897,Yes,499,17,7,2/3/2026,535,535,Emergency Bed,80,62,9/17/2026
+536,Sagar Hospitals,Jayanagar,Multi-Specialty,12.913232,77.613322,Yes,385,3,4,8/4/2026,536,536,Emergency Bed,52,20,9/17/2026
+537,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.908983,77.642775,Yes,128,27,6,8/1/2026,537,537,Operation Theatre,59,43,9/27/2026
+538,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.844587,77.664106,Yes,242,8,4,12/4/2025,538,538,ICU,40,23,9/19/2026
+539,Vanivilas Hospital,Kalaseepalyam,Government,12.957658,77.699217,Yes,433,4,2,3/20/2026,539,539,Ventilator,52,1,9/14/2026
+540,Victoria Hospital,K.R. Market,Government,13.018779,77.595409,Yes,161,18,14,9/28/2026,540,540,Emergency Bed,9,3,9/26/2026
+541,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.91428,77.482357,Yes,232,6,4,12/18/2025,541,541,Operation Theatre,75,39,9/14/2026
+542,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.914761,77.486719,Yes,71,5,3,5/11/2026,542,542,Emergency Bed,51,34,9/7/2026
+543,ESI Hospital,Rajajinagar,Government,13.022641,77.599823,Yes,155,14,15,12/16/2025,543,543,Operation Theatre,35,24,10/4/2026
+544,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.9379,77.573203,Yes,93,21,12,9/15/2026,544,544,Ventilator,55,19,10/2/2026
+545,K.C. General Hospital,Malleshwaram,Government,13.010117,77.693652,Yes,141,3,15,5/20/2026,545,545,Ventilator,35,13,9/7/2026
+546,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.921662,77.549339,Yes,175,11,8,1/26/2026,546,546,Operation Theatre,25,20,9/24/2026
+547,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.93898,77.622324,Yes,173,25,14,4/23/2026,547,547,Emergency Bed,57,17,9/7/2026
+548,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,12.96093,77.69824,Yes,65,8,14,6/18/2026,548,548,Operation Theatre,15,15,9/11/2026
+549,Manipal Hospital,Old Airport Road,Multi-Specialty,12.932328,77.680476,Yes,464,13,1,1/14/2026,549,549,Ventilator,57,45,9/21/2026
+550,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,13.000025,77.572577,Yes,226,6,0,7/8/2026,550,550,ICU,17,8,9/18/2026
+551,NIMHANS,Hosur Road,Specialty,13.031001,77.537606,Yes,49,9,1,2/13/2026,551,551,Ventilator,13,6,9/15/2026
+552,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.848544,77.661837,Yes,160,13,14,1/19/2026,552,552,Ventilator,75,58,9/12/2026
+553,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,13.008083,77.691991,Yes,35,9,11,1/27/2026,553,553,Emergency Bed,8,2,9/14/2026
+554,Sagar Hospitals,Jayanagar,Multi-Specialty,12.909021,77.641864,Yes,320,19,11,4/11/2026,554,554,ICU,61,0,9/22/2026
+555,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.006201,77.568969,Yes,445,24,2,5/12/2026,555,555,Ventilator,30,10,9/16/2026
+556,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.968893,77.747203,Yes,312,26,6,6/13/2026,556,556,Emergency Bed,15,5,9/27/2026
+557,Vanivilas Hospital,Kalaseepalyam,Government,13.037222,77.595153,Yes,229,18,0,9/30/2026,557,557,ICU,71,52,9/9/2026
+558,Victoria Hospital,K.R. Market,Government,12.944892,77.576179,Yes,327,27,0,6/12/2026,558,558,Operation Theatre,45,30,9/7/2026
+559,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.959967,77.700944,Yes,384,24,8,3/2/2026,559,559,Ventilator,22,5,9/13/2026
+560,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.009813,77.694672,Yes,131,16,9,1/11/2026,560,560,Ventilator,80,36,9/28/2026
+561,ESI Hospital,Rajajinagar,Government,13.007676,77.691059,Yes,359,28,11,12/21/2025,561,561,Operation Theatre,15,11,9/29/2026
+562,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.914988,77.606965,Yes,52,12,8,11/11/2025,562,562,Operation Theatre,55,53,9/6/2026
+563,K.C. General Hospital,Malleshwaram,Government,12.993892,77.551089,Yes,384,30,9,6/30/2026,563,563,ICU,78,2,9/4/2026
+564,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.925138,77.591722,Yes,49,27,12,4/24/2026,564,564,Blood Unit,7,3,9/5/2026
+565,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.92677,77.595043,Yes,171,10,13,3/11/2026,565,565,Operation Theatre,16,6,9/26/2026
+566,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.008894,77.695664,Yes,312,28,6,4/12/2026,566,566,Emergency Bed,26,12,9/15/2026
+567,Manipal Hospital,Old Airport Road,Multi-Specialty,13.037291,77.598107,Yes,263,23,11,1/18/2026,567,567,Blood Unit,59,16,9/30/2026
+568,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.919363,77.612825,Yes,468,19,5,5/7/2026,568,568,Ventilator,16,5,9/4/2026
+569,NIMHANS,Hosur Road,Specialty,12.934966,77.626427,Yes,391,27,5,4/16/2026,569,569,Emergency Bed,77,1,9/12/2026
+570,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.976178,77.638587,Yes,466,11,13,4/18/2026,570,570,Operation Theatre,72,58,9/8/2026
+571,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.923584,77.545152,Yes,455,5,15,9/7/2026,571,571,Emergency Bed,68,28,9/12/2026
+572,Sagar Hospitals,Jayanagar,Multi-Specialty,12.914743,77.483965,Yes,261,30,6,1/21/2026,572,572,ICU,31,17,9/25/2026
+573,St. Martha's Hospital,Bengaluru,Multi-Specialty,12.93814,77.623553,Yes,172,15,1,7/19/2026,573,573,Operation Theatre,68,16,9/21/2026
+574,St. John's Medical College Hospital,Koramangala,Teaching Hospital,12.928939,77.592541,Yes,311,30,14,7/23/2026,574,574,Blood Unit,31,13,9/8/2026
+575,Vanivilas Hospital,Kalaseepalyam,Government,12.993899,77.550443,Yes,61,17,10,11/15/2025,575,575,ICU,41,26,9/29/2026
+576,Victoria Hospital,K.R. Market,Government,13.002007,77.567364,Yes,251,10,6,7/10/2026,576,576,ICU,57,1,9/25/2026
+577,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,12.916216,77.482917,Yes,410,26,2,7/30/2026,577,577,ICU,38,28,9/5/2026
+578,Bowring and Lady Curzon Hospital,Shivajinagar,Government,12.931468,77.677627,Yes,264,14,0,9/15/2026,578,578,Ventilator,36,29,10/2/2026
+579,ESI Hospital,Rajajinagar,Government,13.017195,77.595785,Yes,27,30,10,1/6/2026,579,579,Operation Theatre,6,1,9/7/2026
+580,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,13.024143,77.536033,Yes,395,9,7,4/11/2026,580,580,Operation Theatre,46,43,9/28/2026
+581,K.C. General Hospital,Malleshwaram,Government,12.913631,77.609168,Yes,321,11,5,9/1/2026,581,581,Operation Theatre,54,47,9/15/2026
+582,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.843586,77.658527,Yes,392,18,10,2/24/2026,582,582,Emergency Bed,37,6,9/17/2026
+583,Mallige Medical Centre,Rajajinagar,Multi-Specialty,12.923742,77.597011,Yes,203,26,6,7/12/2026,583,583,Emergency Bed,12,5,9/5/2026
+584,Mallya Hospital,Vittal Mallya Road,Multi-Specialty,13.003153,77.692795,Yes,87,8,0,12/7/2025,584,584,Operation Theatre,35,22,9/15/2026
+585,Manipal Hospital,Old Airport Road,Multi-Specialty,12.995352,77.618933,Yes,353,27,1,3/26/2026,585,585,Emergency Bed,10,4,9/18/2026
+586,Narayana Institute of Cardiac Sciences,Electronic City,Cardiac Specialty,12.96127,77.698385,Yes,324,3,3,9/24/2026,586,586,Ventilator,53,25,9/13/2026
+587,NIMHANS,Hosur Road,Specialty,12.846718,77.659534,Yes,214,5,8,2/4/2026,587,587,ICU,52,35,10/3/2026
+588,Rajiv Gandhi Institute of Chest Diseases,Sanjay Gandhi Nagar,Specialty,12.922644,77.595286,Yes,24,11,13,8/14/2026,588,588,ICU,79,33,9/29/2026
+589,Ramaiah Memorial Hospital,MSR Nagar,Multi-Specialty,12.99616,77.620845,Yes,90,15,3,1/16/2026,589,589,Operation Theatre,69,43,9/6/2026
+590,Sagar Hospitals,Jayanagar,Multi-Specialty,12.933462,77.626778,Yes,274,8,6,5/23/2026,590,590,ICU,64,11,9/24/2026
+591,St. Martha's Hospital,Bengaluru,Multi-Specialty,13.001785,77.618863,Yes,229,11,5,9/14/2026,591,591,Operation Theatre,72,18,9/26/2026
+592,St. John's Medical College Hospital,Koramangala,Teaching Hospital,13.019571,77.594462,Yes,497,17,10,6/6/2026,592,592,Ventilator,19,1,9/30/2026
+593,Vanivilas Hospital,Kalaseepalyam,Government,12.965902,77.746612,Yes,76,28,15,7/20/2026,593,593,Ventilator,68,46,9/5/2026
+594,Victoria Hospital,K.R. Market,Government,12.980636,77.6374,Yes,390,5,8,11/9/2025,594,594,Ventilator,60,57,9/6/2026
+595,Bangalore Baptist Hospital,Hebbal,Multi-Specialty,13.035454,77.600818,Yes,155,16,1,8/14/2026,595,595,Blood Unit,38,16,9/18/2026
+596,Bowring and Lady Curzon Hospital,Shivajinagar,Government,13.006493,77.573718,Yes,204,27,10,2/28/2026,596,596,Operation Theatre,45,10,9/24/2026
+597,ESI Hospital,Rajajinagar,Government,12.93196,77.626566,Yes,43,2,4,7/9/2026,597,597,ICU,67,56,10/3/2026
+598,Jayadeva Institute of Cardiovascular Sciences,Jayanagar,Specialty,12.98986,77.552502,Yes,338,10,2,3/28/2026,598,598,ICU,29,1,9/27/2026
+599,K.C. General Hospital,Malleshwaram,Government,12.988463,77.552206,Yes,253,10,12,2/2/2026,599,599,Emergency Bed,28,15,9/26/2026
+600,KIDWAI Memorial Institute of Oncology,Jayanagar,Cancer Specialty,12.931591,77.680775,Yes,77,6,1,7/15/2026,600,600,Operation Theatre,25,13,10/1/2026

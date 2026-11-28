@@ -1,0 +1,601 @@
+doctor_id,hospital_id,doctor_name,specialization,availability,last_updated
+1,1,Doctor_0001,Cardiology,On Call,9/5/2026
+2,2,Doctor_0002,Neurosurgery,On Call,9/9/2026
+3,3,Doctor_0003,Neurosurgery,On Call,9/29/2026
+4,4,Doctor_0004,Neurosurgery,On Call,9/10/2026
+5,5,Doctor_0005,Pediatrics,Available,9/7/2026
+6,6,Doctor_0006,Neurology,On Call,9/5/2026
+7,7,Doctor_0007,Anesthesiology,Available,9/6/2026
+8,8,Doctor_0008,Trauma Surgery,On Call,10/3/2026
+9,9,Doctor_0009,Cardiology,Unavailable,9/14/2026
+10,10,Doctor_0010,Pediatrics,Available,9/12/2026
+11,11,Doctor_0011,Pulmonology,On Duty,9/4/2026
+12,12,Doctor_0012,Pediatrics,Available,9/21/2026
+13,13,Doctor_0013,Orthopedics,On Call,9/23/2026
+14,14,Doctor_0014,Trauma Surgery,On Duty,9/8/2026
+15,15,Doctor_0015,Pulmonology,Available,10/4/2026
+16,16,Doctor_0016,Neurology,On Call,9/7/2026
+17,17,Doctor_0017,Anesthesiology,On Duty,10/2/2026
+18,18,Doctor_0018,Anesthesiology,Unavailable,9/27/2026
+19,19,Doctor_0019,Pediatrics,Unavailable,10/3/2026
+20,20,Doctor_0020,Pulmonology,On Duty,9/17/2026
+21,21,Doctor_0021,Trauma Surgery,On Call,9/8/2026
+22,22,Doctor_0022,Orthopedics,Available,9/20/2026
+23,23,Doctor_0023,Anesthesiology,On Call,10/2/2026
+24,24,Doctor_0024,Anesthesiology,On Call,9/24/2026
+25,25,Doctor_0025,Cardiology,On Call,9/11/2026
+26,26,Doctor_0026,Emergency Medicine,Available,9/22/2026
+27,27,Doctor_0027,Trauma Surgery,Available,9/17/2026
+28,28,Doctor_0028,Pulmonology,Available,9/8/2026
+29,29,Doctor_0029,Cardiology,Unavailable,9/6/2026
+30,30,Doctor_0030,Pulmonology,On Duty,9/14/2026
+31,31,Doctor_0031,Anesthesiology,Unavailable,9/23/2026
+32,32,Doctor_0032,Emergency Medicine,On Duty,9/7/2026
+33,33,Doctor_0033,Anesthesiology,Unavailable,9/17/2026
+34,34,Doctor_0034,Neurosurgery,On Call,9/12/2026
+35,35,Doctor_0035,Pediatrics,On Call,10/1/2026
+36,36,Doctor_0036,Cardiology,On Duty,10/4/2026
+37,37,Doctor_0037,Pediatrics,Unavailable,9/8/2026
+38,38,Doctor_0038,General Medicine,Unavailable,9/12/2026
+39,39,Doctor_0039,Cardiology,Available,9/6/2026
+40,40,Doctor_0040,Neurology,On Call,9/30/2026
+41,41,Doctor_0041,Trauma Surgery,Available,9/26/2026
+42,42,Doctor_0042,Neurosurgery,On Duty,9/28/2026
+43,43,Doctor_0043,Cardiology,On Call,9/28/2026
+44,44,Doctor_0044,Anesthesiology,On Duty,9/12/2026
+45,45,Doctor_0045,Pediatrics,Available,9/10/2026
+46,46,Doctor_0046,Trauma Surgery,Available,9/5/2026
+47,47,Doctor_0047,Neurosurgery,Available,9/10/2026
+48,48,Doctor_0048,Anesthesiology,On Call,9/13/2026
+49,49,Doctor_0049,Neurosurgery,On Duty,9/4/2026
+50,50,Doctor_0050,Anesthesiology,Available,9/18/2026
+51,51,Doctor_0051,Emergency Medicine,On Call,9/8/2026
+52,52,Doctor_0052,Neurosurgery,On Call,9/5/2026
+53,53,Doctor_0053,Pulmonology,On Duty,9/12/2026
+54,54,Doctor_0054,Neurosurgery,On Duty,9/11/2026
+55,55,Doctor_0055,Neurology,Available,9/22/2026
+56,56,Doctor_0056,Neurosurgery,Unavailable,9/18/2026
+57,57,Doctor_0057,Trauma Surgery,On Call,9/15/2026
+58,58,Doctor_0058,Orthopedics,Unavailable,9/22/2026
+59,59,Doctor_0059,Pediatrics,Unavailable,9/20/2026
+60,60,Doctor_0060,Neurology,On Duty,9/21/2026
+61,61,Doctor_0061,Neurosurgery,Unavailable,9/8/2026
+62,62,Doctor_0062,Pulmonology,Unavailable,9/12/2026
+63,63,Doctor_0063,Pulmonology,On Duty,9/28/2026
+64,64,Doctor_0064,Orthopedics,Unavailable,9/13/2026
+65,65,Doctor_0065,Pediatrics,On Duty,9/12/2026
+66,66,Doctor_0066,Neurology,Unavailable,9/12/2026
+67,67,Doctor_0067,Cardiology,Unavailable,9/17/2026
+68,68,Doctor_0068,Anesthesiology,On Call,9/13/2026
+69,69,Doctor_0069,Pulmonology,Unavailable,9/6/2026
+70,70,Doctor_0070,Trauma Surgery,Available,9/18/2026
+71,71,Doctor_0071,Cardiology,Available,9/22/2026
+72,72,Doctor_0072,Neurology,Available,9/13/2026
+73,73,Doctor_0073,Emergency Medicine,On Duty,9/26/2026
+74,74,Doctor_0074,Neurology,Unavailable,9/13/2026
+75,75,Doctor_0075,General Medicine,On Duty,9/8/2026
+76,76,Doctor_0076,Emergency Medicine,Unavailable,9/28/2026
+77,77,Doctor_0077,Pulmonology,Available,9/23/2026
+78,78,Doctor_0078,Anesthesiology,Available,9/15/2026
+79,79,Doctor_0079,Pulmonology,On Duty,9/11/2026
+80,80,Doctor_0080,Pulmonology,On Call,9/27/2026
+81,81,Doctor_0081,Pulmonology,Unavailable,9/12/2026
+82,82,Doctor_0082,Emergency Medicine,On Call,9/22/2026
+83,83,Doctor_0083,Trauma Surgery,Unavailable,9/4/2026
+84,84,Doctor_0084,Pulmonology,Available,10/4/2026
+85,85,Doctor_0085,General Medicine,On Duty,9/15/2026
+86,86,Doctor_0086,Anesthesiology,On Duty,9/5/2026
+87,87,Doctor_0087,Pediatrics,On Duty,9/10/2026
+88,88,Doctor_0088,Orthopedics,Unavailable,9/20/2026
+89,89,Doctor_0089,Neurology,Available,9/29/2026
+90,90,Doctor_0090,Neurology,Available,9/22/2026
+91,91,Doctor_0091,Emergency Medicine,On Call,9/26/2026
+92,92,Doctor_0092,Pulmonology,Unavailable,9/30/2026
+93,93,Doctor_0093,Neurology,Unavailable,10/4/2026
+94,94,Doctor_0094,Pediatrics,On Call,9/12/2026
+95,95,Doctor_0095,Neurology,Available,9/30/2026
+96,96,Doctor_0096,Pediatrics,Available,9/10/2026
+97,97,Doctor_0097,Neurosurgery,Unavailable,9/19/2026
+98,98,Doctor_0098,Neurosurgery,Unavailable,10/2/2026
+99,99,Doctor_0099,Pediatrics,On Duty,9/4/2026
+100,100,Doctor_0100,Neurology,Available,9/9/2026
+101,101,Doctor_0101,Pulmonology,On Duty,9/21/2026
+102,102,Doctor_0102,Pulmonology,On Call,10/2/2026
+103,103,Doctor_0103,Pediatrics,On Duty,9/6/2026
+104,104,Doctor_0104,Orthopedics,Unavailable,9/24/2026
+105,105,Doctor_0105,Pediatrics,Unavailable,9/28/2026
+106,106,Doctor_0106,Neurosurgery,On Call,9/17/2026
+107,107,Doctor_0107,Emergency Medicine,Available,9/13/2026
+108,108,Doctor_0108,Pediatrics,On Call,9/27/2026
+109,109,Doctor_0109,Neurosurgery,On Duty,9/4/2026
+110,110,Doctor_0110,Emergency Medicine,Unavailable,9/22/2026
+111,111,Doctor_0111,Cardiology,On Call,9/26/2026
+112,112,Doctor_0112,Pulmonology,Unavailable,10/4/2026
+113,113,Doctor_0113,Pulmonology,Unavailable,9/18/2026
+114,114,Doctor_0114,Pulmonology,On Call,9/19/2026
+115,115,Doctor_0115,Emergency Medicine,Unavailable,9/6/2026
+116,116,Doctor_0116,Orthopedics,Unavailable,9/18/2026
+117,117,Doctor_0117,Cardiology,Available,9/29/2026
+118,118,Doctor_0118,Pulmonology,Available,9/14/2026
+119,119,Doctor_0119,Cardiology,On Duty,9/13/2026
+120,120,Doctor_0120,Orthopedics,On Call,9/8/2026
+121,121,Doctor_0121,Cardiology,On Duty,9/17/2026
+122,122,Doctor_0122,Trauma Surgery,Available,9/11/2026
+123,123,Doctor_0123,Neurology,Available,9/20/2026
+124,124,Doctor_0124,Pediatrics,Available,10/2/2026
+125,125,Doctor_0125,Cardiology,Available,9/29/2026
+126,126,Doctor_0126,General Medicine,Available,9/16/2026
+127,127,Doctor_0127,Orthopedics,Unavailable,9/21/2026
+128,128,Doctor_0128,Trauma Surgery,On Call,9/14/2026
+129,129,Doctor_0129,Trauma Surgery,On Call,9/24/2026
+130,130,Doctor_0130,Emergency Medicine,On Call,9/13/2026
+131,131,Doctor_0131,Cardiology,Available,9/14/2026
+132,132,Doctor_0132,Neurosurgery,Available,9/10/2026
+133,133,Doctor_0133,Neurosurgery,Available,9/12/2026
+134,134,Doctor_0134,Cardiology,Unavailable,9/5/2026
+135,135,Doctor_0135,Pulmonology,Available,9/25/2026
+136,136,Doctor_0136,General Medicine,Available,9/25/2026
+137,137,Doctor_0137,Anesthesiology,On Call,9/22/2026
+138,138,Doctor_0138,Emergency Medicine,On Call,9/29/2026
+139,139,Doctor_0139,Pulmonology,On Duty,9/30/2026
+140,140,Doctor_0140,Trauma Surgery,Unavailable,9/4/2026
+141,141,Doctor_0141,Neurology,Unavailable,9/13/2026
+142,142,Doctor_0142,Pediatrics,Available,9/17/2026
+143,143,Doctor_0143,Pulmonology,On Duty,10/1/2026
+144,144,Doctor_0144,Emergency Medicine,Available,9/16/2026
+145,145,Doctor_0145,Neurosurgery,On Call,9/17/2026
+146,146,Doctor_0146,Pulmonology,Available,9/25/2026
+147,147,Doctor_0147,Orthopedics,Unavailable,9/28/2026
+148,148,Doctor_0148,Trauma Surgery,On Duty,9/29/2026
+149,149,Doctor_0149,Neurology,On Duty,9/15/2026
+150,150,Doctor_0150,General Medicine,On Duty,10/1/2026
+151,151,Doctor_0151,Neurology,Available,9/7/2026
+152,152,Doctor_0152,Pulmonology,On Call,9/14/2026
+153,153,Doctor_0153,Pulmonology,Available,9/25/2026
+154,154,Doctor_0154,Cardiology,Unavailable,10/1/2026
+155,155,Doctor_0155,Orthopedics,On Call,9/4/2026
+156,156,Doctor_0156,Pediatrics,Unavailable,9/30/2026
+157,157,Doctor_0157,Orthopedics,Available,9/25/2026
+158,158,Doctor_0158,Neurosurgery,Available,9/6/2026
+159,159,Doctor_0159,Orthopedics,Unavailable,9/19/2026
+160,160,Doctor_0160,Anesthesiology,Unavailable,9/15/2026
+161,161,Doctor_0161,General Medicine,On Duty,9/16/2026
+162,162,Doctor_0162,Neurosurgery,Unavailable,9/9/2026
+163,163,Doctor_0163,Pediatrics,On Call,9/29/2026
+164,164,Doctor_0164,Emergency Medicine,Unavailable,9/27/2026
+165,165,Doctor_0165,Orthopedics,On Call,9/26/2026
+166,166,Doctor_0166,Pediatrics,On Duty,9/13/2026
+167,167,Doctor_0167,Pediatrics,On Call,9/20/2026
+168,168,Doctor_0168,Anesthesiology,Unavailable,9/10/2026
+169,169,Doctor_0169,General Medicine,On Call,9/17/2026
+170,170,Doctor_0170,Cardiology,On Duty,9/14/2026
+171,171,Doctor_0171,Neurosurgery,Available,9/8/2026
+172,172,Doctor_0172,General Medicine,On Duty,9/6/2026
+173,173,Doctor_0173,Pulmonology,On Duty,9/26/2026
+174,174,Doctor_0174,Cardiology,Available,9/6/2026
+175,175,Doctor_0175,Emergency Medicine,Available,9/8/2026
+176,176,Doctor_0176,Neurosurgery,On Call,9/10/2026
+177,177,Doctor_0177,Neurosurgery,On Duty,9/5/2026
+178,178,Doctor_0178,Emergency Medicine,Unavailable,9/17/2026
+179,179,Doctor_0179,Pulmonology,On Call,9/14/2026
+180,180,Doctor_0180,Neurology,Unavailable,9/22/2026
+181,181,Doctor_0181,Orthopedics,Unavailable,9/30/2026
+182,182,Doctor_0182,Anesthesiology,Available,9/22/2026
+183,183,Doctor_0183,Pediatrics,Available,9/13/2026
+184,184,Doctor_0184,Orthopedics,On Duty,9/10/2026
+185,185,Doctor_0185,Pulmonology,On Duty,9/20/2026
+186,186,Doctor_0186,Neurology,On Duty,9/16/2026
+187,187,Doctor_0187,Neurosurgery,On Duty,9/11/2026
+188,188,Doctor_0188,Anesthesiology,Unavailable,10/3/2026
+189,189,Doctor_0189,Orthopedics,On Call,9/27/2026
+190,190,Doctor_0190,Cardiology,Unavailable,9/23/2026
+191,191,Doctor_0191,Orthopedics,Available,9/13/2026
+192,192,Doctor_0192,Orthopedics,Unavailable,9/22/2026
+193,193,Doctor_0193,Anesthesiology,On Call,9/6/2026
+194,194,Doctor_0194,Emergency Medicine,Available,9/14/2026
+195,195,Doctor_0195,Pediatrics,Available,9/12/2026
+196,196,Doctor_0196,Pulmonology,Unavailable,9/8/2026
+197,197,Doctor_0197,General Medicine,On Duty,9/22/2026
+198,198,Doctor_0198,Trauma Surgery,Unavailable,9/16/2026
+199,199,Doctor_0199,Cardiology,Unavailable,9/22/2026
+200,200,Doctor_0200,Orthopedics,On Call,9/23/2026
+201,201,Doctor_0201,Pediatrics,On Call,9/9/2026
+202,202,Doctor_0202,Anesthesiology,Available,9/18/2026
+203,203,Doctor_0203,Neurology,On Call,9/29/2026
+204,204,Doctor_0204,Orthopedics,Available,9/18/2026
+205,205,Doctor_0205,General Medicine,On Duty,9/30/2026
+206,206,Doctor_0206,Neurology,On Duty,9/23/2026
+207,207,Doctor_0207,Neurosurgery,Available,9/13/2026
+208,208,Doctor_0208,Orthopedics,On Call,9/9/2026
+209,209,Doctor_0209,Pediatrics,Available,9/19/2026
+210,210,Doctor_0210,Anesthesiology,On Call,9/28/2026
+211,211,Doctor_0211,Neurosurgery,On Duty,9/14/2026
+212,212,Doctor_0212,Trauma Surgery,Available,9/27/2026
+213,213,Doctor_0213,Emergency Medicine,On Duty,9/16/2026
+214,214,Doctor_0214,Neurosurgery,On Duty,9/30/2026
+215,215,Doctor_0215,Pulmonology,Available,9/6/2026
+216,216,Doctor_0216,Neurosurgery,On Duty,10/3/2026
+217,217,Doctor_0217,Neurology,Unavailable,9/5/2026
+218,218,Doctor_0218,Neurology,On Call,9/15/2026
+219,219,Doctor_0219,Neurosurgery,Available,9/6/2026
+220,220,Doctor_0220,General Medicine,Available,9/28/2026
+221,221,Doctor_0221,Anesthesiology,On Call,9/7/2026
+222,222,Doctor_0222,Anesthesiology,On Duty,9/27/2026
+223,223,Doctor_0223,Trauma Surgery,On Duty,9/9/2026
+224,224,Doctor_0224,Neurosurgery,On Duty,9/15/2026
+225,225,Doctor_0225,Pulmonology,Unavailable,9/29/2026
+226,226,Doctor_0226,Pediatrics,On Call,9/15/2026
+227,227,Doctor_0227,Neurosurgery,Available,9/27/2026
+228,228,Doctor_0228,Trauma Surgery,On Call,9/30/2026
+229,229,Doctor_0229,Cardiology,Available,9/28/2026
+230,230,Doctor_0230,Pulmonology,On Call,9/8/2026
+231,231,Doctor_0231,Neurology,Available,9/29/2026
+232,232,Doctor_0232,Anesthesiology,Available,9/6/2026
+233,233,Doctor_0233,Pulmonology,Available,10/2/2026
+234,234,Doctor_0234,Anesthesiology,On Duty,9/6/2026
+235,235,Doctor_0235,Neurosurgery,Available,9/6/2026
+236,236,Doctor_0236,Trauma Surgery,On Call,9/23/2026
+237,237,Doctor_0237,Emergency Medicine,On Call,9/27/2026
+238,238,Doctor_0238,Anesthesiology,On Call,9/23/2026
+239,239,Doctor_0239,Neurosurgery,Available,9/21/2026
+240,240,Doctor_0240,Neurology,Unavailable,9/19/2026
+241,241,Doctor_0241,Orthopedics,Available,9/25/2026
+242,242,Doctor_0242,Neurosurgery,On Call,9/26/2026
+243,243,Doctor_0243,Orthopedics,Available,9/12/2026
+244,244,Doctor_0244,Emergency Medicine,Available,9/18/2026
+245,245,Doctor_0245,Emergency Medicine,On Call,9/14/2026
+246,246,Doctor_0246,Orthopedics,Unavailable,9/21/2026
+247,247,Doctor_0247,Pediatrics,Available,9/30/2026
+248,248,Doctor_0248,Trauma Surgery,Unavailable,9/26/2026
+249,249,Doctor_0249,Pulmonology,On Call,9/16/2026
+250,250,Doctor_0250,Pediatrics,Unavailable,9/13/2026
+251,251,Doctor_0251,Trauma Surgery,On Duty,9/21/2026
+252,252,Doctor_0252,Pulmonology,On Call,9/29/2026
+253,253,Doctor_0253,Pediatrics,On Call,9/26/2026
+254,254,Doctor_0254,General Medicine,Unavailable,9/10/2026
+255,255,Doctor_0255,Trauma Surgery,On Duty,9/7/2026
+256,256,Doctor_0256,Cardiology,On Duty,9/20/2026
+257,257,Doctor_0257,Neurology,Available,9/28/2026
+258,258,Doctor_0258,Pulmonology,On Call,9/9/2026
+259,259,Doctor_0259,Pediatrics,Available,9/29/2026
+260,260,Doctor_0260,Trauma Surgery,Available,9/9/2026
+261,261,Doctor_0261,Cardiology,On Duty,9/19/2026
+262,262,Doctor_0262,Neurosurgery,On Call,10/2/2026
+263,263,Doctor_0263,Cardiology,Unavailable,9/27/2026
+264,264,Doctor_0264,Pediatrics,Available,9/15/2026
+265,265,Doctor_0265,Emergency Medicine,On Call,9/5/2026
+266,266,Doctor_0266,Trauma Surgery,Unavailable,9/12/2026
+267,267,Doctor_0267,Neurosurgery,Available,9/4/2026
+268,268,Doctor_0268,Neurology,On Call,9/20/2026
+269,269,Doctor_0269,Emergency Medicine,On Duty,9/7/2026
+270,270,Doctor_0270,Pulmonology,Unavailable,9/28/2026
+271,271,Doctor_0271,Emergency Medicine,On Duty,9/15/2026
+272,272,Doctor_0272,Neurology,Available,9/23/2026
+273,273,Doctor_0273,Orthopedics,Available,9/29/2026
+274,274,Doctor_0274,Cardiology,Unavailable,9/10/2026
+275,275,Doctor_0275,Trauma Surgery,Unavailable,9/13/2026
+276,276,Doctor_0276,Trauma Surgery,On Call,9/16/2026
+277,277,Doctor_0277,Orthopedics,Available,9/11/2026
+278,278,Doctor_0278,Cardiology,Available,9/17/2026
+279,279,Doctor_0279,General Medicine,Unavailable,9/23/2026
+280,280,Doctor_0280,General Medicine,On Duty,9/15/2026
+281,281,Doctor_0281,Orthopedics,On Call,9/5/2026
+282,282,Doctor_0282,Trauma Surgery,Available,9/26/2026
+283,283,Doctor_0283,Neurology,On Call,9/18/2026
+284,284,Doctor_0284,Cardiology,Available,9/18/2026
+285,285,Doctor_0285,General Medicine,Unavailable,9/4/2026
+286,286,Doctor_0286,Cardiology,Unavailable,9/6/2026
+287,287,Doctor_0287,Pulmonology,Unavailable,9/12/2026
+288,288,Doctor_0288,Anesthesiology,On Call,9/16/2026
+289,289,Doctor_0289,Anesthesiology,On Duty,9/10/2026
+290,290,Doctor_0290,Pediatrics,On Call,9/13/2026
+291,291,Doctor_0291,Anesthesiology,Available,9/19/2026
+292,292,Doctor_0292,Cardiology,Unavailable,10/2/2026
+293,293,Doctor_0293,Trauma Surgery,On Duty,9/13/2026
+294,294,Doctor_0294,Orthopedics,Unavailable,9/21/2026
+295,295,Doctor_0295,Pediatrics,Available,9/12/2026
+296,296,Doctor_0296,General Medicine,On Duty,9/25/2026
+297,297,Doctor_0297,Cardiology,On Call,9/13/2026
+298,298,Doctor_0298,Pediatrics,Available,9/17/2026
+299,299,Doctor_0299,Neurology,On Call,9/24/2026
+300,300,Doctor_0300,Pediatrics,On Duty,9/6/2026
+301,301,Doctor_0301,Neurosurgery,Unavailable,9/29/2026
+302,302,Doctor_0302,Orthopedics,On Call,9/11/2026
+303,303,Doctor_0303,Orthopedics,On Duty,9/11/2026
+304,304,Doctor_0304,Orthopedics,Unavailable,9/28/2026
+305,305,Doctor_0305,Orthopedics,On Duty,9/8/2026
+306,306,Doctor_0306,Orthopedics,Unavailable,9/30/2026
+307,307,Doctor_0307,Cardiology,Available,9/5/2026
+308,308,Doctor_0308,Cardiology,On Call,9/15/2026
+309,309,Doctor_0309,Emergency Medicine,Available,9/7/2026
+310,310,Doctor_0310,Anesthesiology,Unavailable,9/15/2026
+311,311,Doctor_0311,Pediatrics,On Call,9/6/2026
+312,312,Doctor_0312,Neurosurgery,Unavailable,9/19/2026
+313,313,Doctor_0313,Neurology,Unavailable,9/22/2026
+314,314,Doctor_0314,Orthopedics,On Duty,10/3/2026
+315,315,Doctor_0315,Pulmonology,On Call,9/19/2026
+316,316,Doctor_0316,Pulmonology,Available,9/18/2026
+317,317,Doctor_0317,Pediatrics,On Call,9/7/2026
+318,318,Doctor_0318,Neurology,On Call,10/1/2026
+319,319,Doctor_0319,Pulmonology,On Call,9/24/2026
+320,320,Doctor_0320,Emergency Medicine,Available,9/13/2026
+321,321,Doctor_0321,Orthopedics,On Call,9/16/2026
+322,322,Doctor_0322,Cardiology,Unavailable,9/23/2026
+323,323,Doctor_0323,Neurosurgery,Unavailable,9/29/2026
+324,324,Doctor_0324,Pulmonology,Unavailable,9/27/2026
+325,325,Doctor_0325,General Medicine,On Call,9/4/2026
+326,326,Doctor_0326,Neurosurgery,Unavailable,9/23/2026
+327,327,Doctor_0327,Neurology,On Call,9/21/2026
+328,328,Doctor_0328,Orthopedics,On Call,9/12/2026
+329,329,Doctor_0329,Pediatrics,Unavailable,9/7/2026
+330,330,Doctor_0330,Trauma Surgery,Unavailable,9/20/2026
+331,331,Doctor_0331,Neurology,On Duty,9/16/2026
+332,332,Doctor_0332,Orthopedics,Available,9/11/2026
+333,333,Doctor_0333,General Medicine,On Duty,9/17/2026
+334,334,Doctor_0334,Trauma Surgery,On Call,9/28/2026
+335,335,Doctor_0335,Neurology,On Duty,9/19/2026
+336,336,Doctor_0336,Emergency Medicine,On Duty,9/21/2026
+337,337,Doctor_0337,Anesthesiology,On Duty,9/6/2026
+338,338,Doctor_0338,Pulmonology,Unavailable,9/9/2026
+339,339,Doctor_0339,Anesthesiology,Unavailable,9/26/2026
+340,340,Doctor_0340,Pulmonology,Available,9/22/2026
+341,341,Doctor_0341,Cardiology,On Duty,10/3/2026
+342,342,Doctor_0342,Orthopedics,Unavailable,9/19/2026
+343,343,Doctor_0343,Cardiology,On Call,9/11/2026
+344,344,Doctor_0344,Pediatrics,Unavailable,9/23/2026
+345,345,Doctor_0345,Pediatrics,Unavailable,9/23/2026
+346,346,Doctor_0346,Emergency Medicine,On Call,10/1/2026
+347,347,Doctor_0347,Pediatrics,On Duty,9/16/2026
+348,348,Doctor_0348,Neurosurgery,On Duty,9/10/2026
+349,349,Doctor_0349,General Medicine,Unavailable,9/24/2026
+350,350,Doctor_0350,Pulmonology,On Call,9/10/2026
+351,351,Doctor_0351,Anesthesiology,Available,9/22/2026
+352,352,Doctor_0352,Neurosurgery,Unavailable,9/20/2026
+353,353,Doctor_0353,Neurology,On Duty,9/14/2026
+354,354,Doctor_0354,Pediatrics,On Call,9/14/2026
+355,355,Doctor_0355,Neurosurgery,On Call,9/7/2026
+356,356,Doctor_0356,Cardiology,Available,9/29/2026
+357,357,Doctor_0357,Pediatrics,On Duty,9/24/2026
+358,358,Doctor_0358,Pediatrics,Unavailable,9/12/2026
+359,359,Doctor_0359,General Medicine,On Call,9/26/2026
+360,360,Doctor_0360,Anesthesiology,Unavailable,9/11/2026
+361,361,Doctor_0361,Neurosurgery,On Call,9/21/2026
+362,362,Doctor_0362,Neurology,On Duty,9/7/2026
+363,363,Doctor_0363,Emergency Medicine,On Duty,9/11/2026
+364,364,Doctor_0364,Orthopedics,Unavailable,9/4/2026
+365,365,Doctor_0365,Cardiology,On Duty,9/29/2026
+366,366,Doctor_0366,Trauma Surgery,Available,10/1/2026
+367,367,Doctor_0367,Cardiology,On Call,9/17/2026
+368,368,Doctor_0368,Emergency Medicine,Available,9/10/2026
+369,369,Doctor_0369,Trauma Surgery,Available,10/1/2026
+370,370,Doctor_0370,General Medicine,On Duty,10/2/2026
+371,371,Doctor_0371,Trauma Surgery,Unavailable,9/27/2026
+372,372,Doctor_0372,Orthopedics,Unavailable,9/20/2026
+373,373,Doctor_0373,Neurology,On Duty,9/18/2026
+374,374,Doctor_0374,Neurology,Available,10/3/2026
+375,375,Doctor_0375,Pediatrics,Unavailable,9/7/2026
+376,376,Doctor_0376,Anesthesiology,On Call,9/7/2026
+377,377,Doctor_0377,Pulmonology,Unavailable,9/17/2026
+378,378,Doctor_0378,Anesthesiology,On Duty,9/4/2026
+379,379,Doctor_0379,Pulmonology,On Duty,9/16/2026
+380,380,Doctor_0380,Neurosurgery,On Call,9/14/2026
+381,381,Doctor_0381,Neurosurgery,On Call,9/18/2026
+382,382,Doctor_0382,Pulmonology,Unavailable,9/5/2026
+383,383,Doctor_0383,Pediatrics,On Call,9/17/2026
+384,384,Doctor_0384,Orthopedics,Available,9/20/2026
+385,385,Doctor_0385,General Medicine,Unavailable,9/21/2026
+386,386,Doctor_0386,General Medicine,On Duty,9/25/2026
+387,387,Doctor_0387,Emergency Medicine,Available,9/18/2026
+388,388,Doctor_0388,Neurology,Unavailable,9/25/2026
+389,389,Doctor_0389,Anesthesiology,Available,9/12/2026
+390,390,Doctor_0390,Anesthesiology,On Call,9/25/2026
+391,391,Doctor_0391,Emergency Medicine,On Call,9/9/2026
+392,392,Doctor_0392,General Medicine,On Duty,9/9/2026
+393,393,Doctor_0393,Emergency Medicine,Unavailable,9/28/2026
+394,394,Doctor_0394,Trauma Surgery,On Call,9/22/2026
+395,395,Doctor_0395,Orthopedics,On Duty,9/12/2026
+396,396,Doctor_0396,Trauma Surgery,On Call,9/27/2026
+397,397,Doctor_0397,General Medicine,Available,9/21/2026
+398,398,Doctor_0398,Orthopedics,Unavailable,9/25/2026
+399,399,Doctor_0399,Pulmonology,Unavailable,9/21/2026
+400,400,Doctor_0400,Orthopedics,Available,9/29/2026
+401,401,Doctor_0401,Neurology,Unavailable,10/1/2026
+402,402,Doctor_0402,Anesthesiology,On Call,9/26/2026
+403,403,Doctor_0403,Neurosurgery,On Call,9/28/2026
+404,404,Doctor_0404,Pediatrics,Available,9/30/2026
+405,405,Doctor_0405,Emergency Medicine,Available,9/29/2026
+406,406,Doctor_0406,Cardiology,Unavailable,9/26/2026
+407,407,Doctor_0407,Neurology,On Call,9/11/2026
+408,408,Doctor_0408,Emergency Medicine,On Duty,10/2/2026
+409,409,Doctor_0409,Neurology,Available,9/19/2026
+410,410,Doctor_0410,Orthopedics,Unavailable,9/21/2026
+411,411,Doctor_0411,General Medicine,On Call,9/23/2026
+412,412,Doctor_0412,Anesthesiology,Available,9/24/2026
+413,413,Doctor_0413,Cardiology,On Duty,10/3/2026
+414,414,Doctor_0414,General Medicine,On Call,10/2/2026
+415,415,Doctor_0415,Pulmonology,On Call,9/29/2026
+416,416,Doctor_0416,Orthopedics,Unavailable,9/8/2026
+417,417,Doctor_0417,Trauma Surgery,Available,10/1/2026
+418,418,Doctor_0418,Orthopedics,On Call,9/10/2026
+419,419,Doctor_0419,Anesthesiology,On Duty,9/11/2026
+420,420,Doctor_0420,Emergency Medicine,On Duty,9/20/2026
+421,421,Doctor_0421,Cardiology,On Duty,9/19/2026
+422,422,Doctor_0422,Trauma Surgery,Unavailable,9/5/2026
+423,423,Doctor_0423,Pediatrics,On Duty,9/14/2026
+424,424,Doctor_0424,Emergency Medicine,Available,9/26/2026
+425,425,Doctor_0425,Anesthesiology,Unavailable,9/28/2026
+426,426,Doctor_0426,Pediatrics,Available,9/7/2026
+427,427,Doctor_0427,Orthopedics,Available,9/27/2026
+428,428,Doctor_0428,Trauma Surgery,Unavailable,10/4/2026
+429,429,Doctor_0429,Neurology,Unavailable,9/16/2026
+430,430,Doctor_0430,Cardiology,On Call,9/9/2026
+431,431,Doctor_0431,Orthopedics,Available,10/3/2026
+432,432,Doctor_0432,Neurosurgery,On Call,9/12/2026
+433,433,Doctor_0433,Neurosurgery,On Duty,9/23/2026
+434,434,Doctor_0434,Cardiology,On Duty,9/29/2026
+435,435,Doctor_0435,Anesthesiology,Available,9/13/2026
+436,436,Doctor_0436,Neurosurgery,Unavailable,9/5/2026
+437,437,Doctor_0437,Emergency Medicine,Available,9/23/2026
+438,438,Doctor_0438,Neurology,Available,9/30/2026
+439,439,Doctor_0439,Anesthesiology,On Duty,9/24/2026
+440,440,Doctor_0440,Pulmonology,Unavailable,9/9/2026
+441,441,Doctor_0441,Anesthesiology,On Duty,10/4/2026
+442,442,Doctor_0442,Trauma Surgery,Unavailable,9/11/2026
+443,443,Doctor_0443,Neurology,Unavailable,9/6/2026
+444,444,Doctor_0444,Emergency Medicine,On Call,9/12/2026
+445,445,Doctor_0445,Anesthesiology,Unavailable,9/17/2026
+446,446,Doctor_0446,Anesthesiology,On Duty,9/16/2026
+447,447,Doctor_0447,Neurology,Unavailable,9/24/2026
+448,448,Doctor_0448,Anesthesiology,Unavailable,9/7/2026
+449,449,Doctor_0449,Neurosurgery,On Duty,10/2/2026
+450,450,Doctor_0450,Pulmonology,On Duty,9/20/2026
+451,451,Doctor_0451,General Medicine,Unavailable,9/17/2026
+452,452,Doctor_0452,Pediatrics,On Call,10/4/2026
+453,453,Doctor_0453,Pulmonology,On Call,9/11/2026
+454,454,Doctor_0454,Neurology,Available,9/15/2026
+455,455,Doctor_0455,Pediatrics,On Duty,9/24/2026
+456,456,Doctor_0456,Cardiology,On Call,9/28/2026
+457,457,Doctor_0457,Pulmonology,On Call,9/10/2026
+458,458,Doctor_0458,Pulmonology,On Duty,9/15/2026
+459,459,Doctor_0459,General Medicine,Unavailable,9/21/2026
+460,460,Doctor_0460,Pediatrics,Available,10/1/2026
+461,461,Doctor_0461,Pulmonology,Available,10/3/2026
+462,462,Doctor_0462,Neurology,On Duty,9/7/2026
+463,463,Doctor_0463,Emergency Medicine,On Duty,10/1/2026
+464,464,Doctor_0464,Anesthesiology,On Duty,10/1/2026
+465,465,Doctor_0465,Emergency Medicine,On Call,9/13/2026
+466,466,Doctor_0466,Anesthesiology,Unavailable,10/3/2026
+467,467,Doctor_0467,Pediatrics,On Duty,9/15/2026
+468,468,Doctor_0468,Cardiology,Available,9/5/2026
+469,469,Doctor_0469,Orthopedics,On Call,9/5/2026
+470,470,Doctor_0470,Cardiology,On Call,9/9/2026
+471,471,Doctor_0471,Emergency Medicine,Unavailable,9/17/2026
+472,472,Doctor_0472,Trauma Surgery,Unavailable,9/9/2026
+473,473,Doctor_0473,Emergency Medicine,Unavailable,9/18/2026
+474,474,Doctor_0474,Emergency Medicine,Available,9/8/2026
+475,475,Doctor_0475,General Medicine,Available,9/4/2026
+476,476,Doctor_0476,Orthopedics,Available,10/1/2026
+477,477,Doctor_0477,Orthopedics,On Call,9/28/2026
+478,478,Doctor_0478,Orthopedics,On Duty,9/16/2026
+479,479,Doctor_0479,Neurology,On Call,9/11/2026
+480,480,Doctor_0480,Cardiology,Unavailable,9/13/2026
+481,481,Doctor_0481,Anesthesiology,On Call,9/6/2026
+482,482,Doctor_0482,Cardiology,On Duty,9/9/2026
+483,483,Doctor_0483,Neurology,On Call,9/18/2026
+484,484,Doctor_0484,Pediatrics,On Duty,9/17/2026
+485,485,Doctor_0485,Neurosurgery,On Call,9/5/2026
+486,486,Doctor_0486,Pediatrics,Unavailable,9/17/2026
+487,487,Doctor_0487,Pediatrics,Unavailable,9/21/2026
+488,488,Doctor_0488,Trauma Surgery,Unavailable,9/15/2026
+489,489,Doctor_0489,Orthopedics,On Duty,9/22/2026
+490,490,Doctor_0490,Pulmonology,Unavailable,9/23/2026
+491,491,Doctor_0491,Anesthesiology,On Call,9/4/2026
+492,492,Doctor_0492,Trauma Surgery,Available,9/11/2026
+493,493,Doctor_0493,Emergency Medicine,Unavailable,9/15/2026
+494,494,Doctor_0494,Emergency Medicine,On Duty,9/6/2026
+495,495,Doctor_0495,General Medicine,Available,9/25/2026
+496,496,Doctor_0496,Orthopedics,On Duty,9/7/2026
+497,497,Doctor_0497,Pediatrics,Available,9/10/2026
+498,498,Doctor_0498,General Medicine,On Duty,10/1/2026
+499,499,Doctor_0499,Emergency Medicine,On Call,9/23/2026
+500,500,Doctor_0500,Neurology,On Duty,9/26/2026
+501,501,Doctor_0501,Pediatrics,On Duty,9/27/2026
+502,502,Doctor_0502,General Medicine,Unavailable,10/2/2026
+503,503,Doctor_0503,Neurosurgery,On Call,9/16/2026
+504,504,Doctor_0504,Orthopedics,Available,9/11/2026
+505,505,Doctor_0505,Pediatrics,On Call,9/29/2026
+506,506,Doctor_0506,Anesthesiology,Available,9/15/2026
+507,507,Doctor_0507,General Medicine,Available,9/11/2026
+508,508,Doctor_0508,Neurosurgery,On Call,10/2/2026
+509,509,Doctor_0509,Emergency Medicine,Unavailable,9/23/2026
+510,510,Doctor_0510,Trauma Surgery,On Call,9/5/2026
+511,511,Doctor_0511,Cardiology,On Duty,9/11/2026
+512,512,Doctor_0512,Neurosurgery,Available,9/14/2026
+513,513,Doctor_0513,Trauma Surgery,Available,9/25/2026
+514,514,Doctor_0514,Pulmonology,Available,9/24/2026
+515,515,Doctor_0515,Pulmonology,On Duty,9/24/2026
+516,516,Doctor_0516,Pulmonology,On Duty,9/30/2026
+517,517,Doctor_0517,Emergency Medicine,On Call,9/20/2026
+518,518,Doctor_0518,Neurosurgery,Available,9/27/2026
+519,519,Doctor_0519,Trauma Surgery,Unavailable,9/9/2026
+520,520,Doctor_0520,Trauma Surgery,On Duty,9/30/2026
+521,521,Doctor_0521,Pediatrics,Available,9/19/2026
+522,522,Doctor_0522,Neurosurgery,Available,9/17/2026
+523,523,Doctor_0523,Trauma Surgery,Unavailable,10/2/2026
+524,524,Doctor_0524,Trauma Surgery,On Call,9/10/2026
+525,525,Doctor_0525,Neurology,On Duty,9/19/2026
+526,526,Doctor_0526,Pulmonology,On Duty,9/19/2026
+527,527,Doctor_0527,Trauma Surgery,On Duty,9/17/2026
+528,528,Doctor_0528,Neurosurgery,On Duty,9/27/2026
+529,529,Doctor_0529,Cardiology,Unavailable,9/10/2026
+530,530,Doctor_0530,Trauma Surgery,Unavailable,9/13/2026
+531,531,Doctor_0531,Neurosurgery,Available,10/1/2026
+532,532,Doctor_0532,Trauma Surgery,On Call,9/23/2026
+533,533,Doctor_0533,Pediatrics,On Duty,9/24/2026
+534,534,Doctor_0534,Pediatrics,Available,9/10/2026
+535,535,Doctor_0535,General Medicine,On Duty,9/23/2026
+536,536,Doctor_0536,Neurosurgery,On Call,9/15/2026
+537,537,Doctor_0537,Neurology,On Call,10/3/2026
+538,538,Doctor_0538,Orthopedics,On Duty,9/13/2026
+539,539,Doctor_0539,Pediatrics,On Duty,9/10/2026
+540,540,Doctor_0540,Cardiology,Available,9/11/2026
+541,541,Doctor_0541,Emergency Medicine,On Duty,9/4/2026
+542,542,Doctor_0542,Neurosurgery,On Duty,9/7/2026
+543,543,Doctor_0543,General Medicine,Available,9/24/2026
+544,544,Doctor_0544,Cardiology,Unavailable,9/20/2026
+545,545,Doctor_0545,Anesthesiology,Available,9/24/2026
+546,546,Doctor_0546,Orthopedics,On Duty,9/28/2026
+547,547,Doctor_0547,Pulmonology,Unavailable,9/17/2026
+548,548,Doctor_0548,Anesthesiology,On Duty,9/12/2026
+549,549,Doctor_0549,Emergency Medicine,On Call,9/16/2026
+550,550,Doctor_0550,Pulmonology,Available,9/26/2026
+551,551,Doctor_0551,Neurology,Available,9/25/2026
+552,552,Doctor_0552,Orthopedics,Unavailable,10/3/2026
+553,553,Doctor_0553,Anesthesiology,Available,10/2/2026
+554,554,Doctor_0554,Trauma Surgery,Unavailable,9/13/2026
+555,555,Doctor_0555,Pediatrics,Available,10/4/2026
+556,556,Doctor_0556,General Medicine,On Call,9/27/2026
+557,557,Doctor_0557,Trauma Surgery,Available,9/6/2026
+558,558,Doctor_0558,Pediatrics,On Call,9/7/2026
+559,559,Doctor_0559,Neurosurgery,Available,9/29/2026
+560,560,Doctor_0560,Orthopedics,On Call,9/17/2026
+561,561,Doctor_0561,Emergency Medicine,Available,9/27/2026
+562,562,Doctor_0562,Pulmonology,Unavailable,9/24/2026
+563,563,Doctor_0563,Anesthesiology,On Call,9/11/2026
+564,564,Doctor_0564,Neurology,Available,9/23/2026
+565,565,Doctor_0565,Pediatrics,Unavailable,9/14/2026
+566,566,Doctor_0566,General Medicine,On Duty,9/18/2026
+567,567,Doctor_0567,General Medicine,Available,9/14/2026
+568,568,Doctor_0568,General Medicine,On Call,9/6/2026
+569,569,Doctor_0569,Emergency Medicine,Unavailable,9/27/2026
+570,570,Doctor_0570,Neurology,Unavailable,9/6/2026
+571,571,Doctor_0571,Trauma Surgery,On Duty,10/2/2026
+572,572,Doctor_0572,Trauma Surgery,On Duty,9/21/2026
+573,573,Doctor_0573,Orthopedics,On Duty,9/21/2026
+574,574,Doctor_0574,General Medicine,Unavailable,9/20/2026
+575,575,Doctor_0575,Pulmonology,On Duty,9/28/2026
+576,576,Doctor_0576,Neurology,On Duty,9/7/2026
+577,577,Doctor_0577,Neurology,Unavailable,9/12/2026
+578,578,Doctor_0578,Pulmonology,On Duty,9/21/2026
+579,579,Doctor_0579,Neurology,On Duty,9/24/2026
+580,580,Doctor_0580,Cardiology,Available,9/29/2026
+581,581,Doctor_0581,Pediatrics,On Duty,9/11/2026
+582,582,Doctor_0582,Emergency Medicine,Unavailable,9/6/2026
+583,583,Doctor_0583,Trauma Surgery,On Call,9/25/2026
+584,584,Doctor_0584,Anesthesiology,Unavailable,9/30/2026
+585,585,Doctor_0585,Orthopedics,Available,9/30/2026
+586,586,Doctor_0586,Neurology,Available,9/10/2026
+587,587,Doctor_0587,Neurosurgery,Unavailable,9/15/2026
+588,588,Doctor_0588,Neurosurgery,On Duty,9/15/2026
+589,589,Doctor_0589,Orthopedics,On Duty,9/13/2026
+590,590,Doctor_0590,Emergency Medicine,Unavailable,10/2/2026
+591,591,Doctor_0591,Anesthesiology,On Duty,9/18/2026
+592,592,Doctor_0592,Neurosurgery,On Call,9/12/2026
+593,593,Doctor_0593,Pediatrics,On Duty,9/7/2026
+594,594,Doctor_0594,Trauma Surgery,On Call,9/19/2026
+595,595,Doctor_0595,Neurology,On Duty,9/28/2026
+596,596,Doctor_0596,Orthopedics,Available,9/21/2026
+597,597,Doctor_0597,Emergency Medicine,Unavailable,9/4/2026
+598,598,Doctor_0598,Trauma Surgery,On Duty,9/11/2026
+599,599,Doctor_0599,Orthopedics,On Duty,10/2/2026
+600,600,Doctor_0600,Neurology,On Call,9/7/2026
